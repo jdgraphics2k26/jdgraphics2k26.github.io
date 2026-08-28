@@ -1,0 +1,729 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JD GRAPHICS — Elegant Creative Solutions for a Digital World</title>
+<meta name="description" content="JD Graphics — Frontend, logos, posters, banners & art by Janidu. Live demos you can test. WhatsApp +94782391940 • jdgraphics2k26@outlook.com">
+<meta name="theme-color" content="#071e22">
+<meta property="og:title" content="JD GRAPHICS — Portfolio">
+<meta property="og:description" content="Live websites, logos, graphics & art — crafted with elegance.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect width='32' height='32' rx='7' fill='%23071e22'/%3E%3Crect x='1' y='1' width='30' height='30' rx='6' fill='none' stroke='%23c8ab6b' stroke-width='1.2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Orbitron,monospace' font-weight='900' font-size='10.5' fill='white'%3E%26lt;JD%26gt;%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--dark:#071e22;--dark2:#0b2e33;--gold:#c8ab6b;--gold2:#f0d9a0;--border:rgba(200,171,107,.28);--muted:#9fbdb9;--card:#0f2e34ee;--ease:cubic-bezier(.16,1,.3,1)}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font-family:'Poppins',sans-serif;background:var(--dark2);color:#e9f1f0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+#progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:999;will-change:width}
+#preloader{position:fixed;inset:0;background:#061a1d;display:grid;place-items:center;z-index:1000;transition:opacity .45s}
+#preloader.hide{opacity:0;visibility:hidden;pointer-events:none}
+.pre-logo{font-family:'Orbitron',sans-serif;font-size:42px;font-weight:900;color:#fff;display:flex;align-items:center;gap:2px}
+.pre-logo .b{font-weight:300}
+.pre-logo .rocket{color:var(--gold);font-size:18px;transform:rotate(-35deg);animation:preRocket 1.6s ease-in-out infinite}
+@keyframes preRocket{0%,100%{transform:rotate(-35deg) translateY(-10px)}50%{transform:rotate(-35deg) translateY(-14px)}}
+.pre-bar{width:120px;height:2px;background:rgba(255,255,255,.08);border-radius:20px;overflow:hidden;margin:14px auto 0}
+.pre-bar span{display:block;height:100%;width:0;background:var(--gold);animation:load 1s ease forwards}
+@keyframes load{to{width:100%}}
+.bg-fixed{position:fixed;inset:0;z-index:-3;background:radial-gradient(900px 700px at 12% 6%, rgba(58,125,124,.85) 0%, transparent 65%),radial-gradient(800px 600px at 88% 28%, rgba(45,105,105,.6) 0%, transparent 65%),linear-gradient(180deg,#0d3338 0%,#0b2e33 35%,#0e353a 70%,#071e22 100%)}
+.bg-waves{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden;opacity:.92}
+.wave{position:absolute;left:-6%;width:114%}
+.wave svg{width:100%;height:auto;display:block}
+.wave-top{top:-1%;transform:rotate(-1.5deg)} .wave-mid{top:34%;transform:rotate(-1deg)} .wave-bot{bottom:-3%;transform:rotate(-1.5deg)}
+.cursor-glow{position:fixed;width:520px;height:520px;pointer-events:none;z-index:1;transform:translate(-50%,-50%);opacity:0;transition:opacity .3s;background:radial-gradient(circle, rgba(200,171,107,.13) 0%, transparent 70%);border-radius:50%;will-change:transform;mix-blend-mode:plus-lighter}
+.cursor-glow.on{opacity:1}
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(7,30,34,.72);backdrop-filter:blur(16px) saturate(1.2);border-bottom:1px solid rgba(200,171,107,.14);display:flex;align-items:center;justify-content:space-between;padding:14px 36px;transition:.3s}
+header.scrolled{padding:10px 36px;background:rgba(7,30,34,.92);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.logo{display:flex;align-items:center;gap:12px;cursor:pointer}
+.logo-mark{font-family:'Orbitron',sans-serif;display:flex;align-items:center;gap:1px;font-size:24px;font-weight:900}
+.logo-mark .b{font-weight:300;font-size:27px;color:#fff}
+.logo-mark .jd{letter-spacing:-2px;color:#fff}
+.logo-mark .rocket{margin-left:-6px;margin-top:-9px;transform:rotate(-35deg);color:var(--gold);font-size:14px;animation:rocketFloat 3s ease-in-out infinite}
+@keyframes rocketFloat{0%,100%{transform:rotate(-35deg) translateY(0)}50%{transform:rotate(-35deg) translateY(-4px)}}
+.logo-text{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:.14em;font-size:12.5px;color:#fff}
+.logo-sub{font-size:8px;letter-spacing:.18em;color:var(--gold2);margin-top:-2px;font-weight:600}
+nav{display:flex;gap:6px;align-items:center}
+nav a{color:#cfe3e1;font-size:11px;letter-spacing:.09em;padding:7px 14px;border:1px solid transparent;border-radius:100px;transition:.2s;font-weight:500}
+nav a.active,nav a:hover{border-color:var(--gold);color:var(--gold2);background:rgba(200,171,107,.1)}
+.hamburger{display:none;background:none;border:none;color:var(--gold2);font-size:22px;cursor:pointer}
+@media(max-width:900px){nav{position:fixed;top:62px;left:0;right:0;background:rgba(7,30,34,.98);flex-direction:column;padding:20px;gap:10px;transform:translateY(-130%);transition:.36s var(--ease);box-shadow:0 20px 40px rgba(0,0,0,.4)}nav.open{transform:translateY(0)}.hamburger{display:block}header{padding:12px 16px}}
+section{max-width:1280px;margin:0 auto;padding:72px 32px;position:relative}
+@media(max-width:640px){section{padding:56px 16px}}
+/* HERO */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding-top:132px;padding-bottom:36px}
+@media(max-width:980px){.hero{grid-template-columns:1fr;gap:30px;padding-top:110px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(200,171,107,.1);border:1px solid rgba(200,171,107,.2);color:var(--gold2);padding:6px 12px;border-radius:100px;font-size:10px;letter-spacing:.12em;font-weight:600}
+.eyebrow i{font-size:8px;color:#3dd68c;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(32px,4.2vw,54px);line-height:.96;font-weight:700;letter-spacing:-.03em;margin:16px 0 14px;color:#fff}
+.hero h1 em{background:linear-gradient(100deg,var(--gold) 0%,var(--gold2) 50%,#fff2c8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p.sub{color:#c9ddd9;font-size:14.5px;line-height:1.75;max-width:560px;font-weight:300}
+.hero p.sub b{color:#fff;font-weight:600}
+.hero p.sub span{color:var(--gold2);font-weight:600}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn-primary{background:linear-gradient(135deg,var(--gold) 0%,var(--gold2) 100%);color:#071e22;border:none;padding:13px 24px;border-radius:100px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 10px 30px rgba(200,171,107,.28);transition:.2s;display:inline-flex;align-items:center;gap:8px}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(200,171,107,.38)}
+.btn-ghost{border:1px solid rgba(200,171,107,.4);color:var(--gold2);background:rgba(255,255,255,.03);backdrop-filter:blur(8px);padding:13px 24px;border-radius:100px;font-size:13px;font-weight:600;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:8px}
+.btn-ghost:hover{background:rgba(200,171,107,.12);border-color:var(--gold);transform:translateY(-2px)}
+.hero-meta{display:flex;gap:18px;margin-top:18px;flex-wrap:wrap}
+.meta{font-size:11px;color:#9fbdb9;display:flex;align-items:center;gap:6px}
+.meta i{color:var(--gold)}
+.hero-visual{position:relative;height:540px;display:grid;place-items:center}
+@media(max-width:980px){.hero-visual{height:480px}}
+@media(max-width:640px){.hero-visual{height:460px}}
+.browser{position:absolute;background:#0f1f22;border:1px solid rgba(200,171,107,.25);border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45);transition:transform .35s var(--ease), box-shadow .35s;will-change:transform}
+.browser:hover{box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.b-top{height:28px;background:#0a1a1e;border-bottom:1px solid rgba(200,171,107,.15);display:flex;align-items:center;gap:6px;padding:0 10px}
+.b-dot{width:9px;height:9px;border-radius:50%}.r{background:#ff5f56}.y{background:#ffbd2e}.g{background:#27c93f}
+.b-title{margin-left:auto;font-size:8.5px;letter-spacing:.07em;color:#7fa8a3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62%}
+.b-body{overflow:hidden;background:#0a0e13}
+.b-body img{width:100%;height:100%;object-fit:cover;display:block}
+.h-ceylon{width:340px;height:184px;top:8px;right:10px;transform:rotate(1.1deg);z-index:3}
+.h-fashion{width:214px;height:332px;left:8px;top:50%;transform:translateY(-50%) rotate(-1.3deg);z-index:2}
+.h-music{width:300px;height:178px;bottom:12px;right:26px;transform:rotate(.9deg);z-index:1}
+@media(max-width:640px){.h-ceylon{width:88%;right:6%;top:0;height:164px}.h-music{width:84%;right:8%;bottom:8px;height:152px}.h-fashion{width:46%;height:288px;left:2%}}
+/* filters */
+.filters-wrap{position:sticky;top:68px;z-index:20;backdrop-filter:blur(14px);background:rgba(7,30,34,.55);border:1px solid rgba(200,171,107,.15);border-radius:100px;padding:8px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:28px auto 28px;max-width:760px;box-shadow:0 8px 30px rgba(0,0,0,.2)}
+.filters-wrap button{background:transparent;border:1px solid transparent;color:#cfe3e1;padding:8px 16px;border-radius:100px;font-size:11px;letter-spacing:.06em;font-weight:600;cursor:pointer;transition:.2s}
+.filters-wrap button.active,.filters-wrap button:hover{background:var(--gold);color:#071e22;border-color:var(--gold);transform:translateY(-1px)}
+/* MASONRY — no gaps, card fits image, vertical independent */
+.work-grid{column-count:3;column-gap:16px}
+@media(max-width:900px){.work-grid{column-count:2}}
+@media(max-width:640px){.work-grid{column-count:1}}
+.work-grid .card{break-inside:avoid;margin-bottom:16px;display:inline-block;width:100%;vertical-align:top}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;backdrop-filter:blur(10px);transition:transform .32s var(--ease), border-color .32s, box-shadow .32s;position:relative;will-change:transform}
+.card:hover{transform:translateY(-6px);border-color:rgba(200,171,107,.55);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.card-img{position:relative;overflow:hidden;background:#0f2e34}
+.card-img img{width:100%;height:auto;display:block;transition:transform .45s var(--ease)}
+.card:hover .card-img img{transform:scale(1.06)}
+.card[data-category="websites"]{border-color:rgba(200,171,107,.32)}
+.card[data-category="websites"]:hover{border-color:var(--gold);box-shadow:0 20px 50px rgba(0,0,0,.45), 0 0 0 1px rgba(200,171,107,.2)}
+.live-dot{width:7px;height:7px;background:#25D366;border-radius:50%;display:inline-block;animation:pulseDot 1.4s infinite;box-shadow:0 0 8px rgba(37,211,102,.6)}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.25);opacity:.8}}
+.card[data-category="websites"] .card-badge{animation:liveGlow 2.4s ease-in-out infinite}
+@keyframes liveGlow{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}50%{box-shadow:0 0 0 6px rgba(37,211,102,.10)}}
+.card[data-category="websites"] .ov-btn i{animation:bounceLive 1.6s ease-in-out infinite}
+@keyframes bounceLive{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+.card-badge{position:absolute;top:10px;left:10px;background:rgba(7,30,34,.92);border:1px solid var(--gold);color:var(--gold2);font-size:8.5px;font-weight:700;letter-spacing:.08em;padding:5px 9px;border-radius:100px;backdrop-filter:blur(6px);display:flex;align-items:center;gap:5px;z-index:2}
+.card-overlay{position:absolute;inset:0;background:linear-gradient(to top, rgba(0,0,0,.68) 0%, rgba(0,0,0,.18) 50%, transparent 100%);opacity:0;transition:.32s;display:flex;flex-direction:column;justify-content:end;padding:14px;pointer-events:none}
+.card:hover .card-overlay{opacity:1}
+.ov-btn{align-self:center;background:#fff;color:#071e22;padding:9px 16px;border-radius:100px;font-size:11px;font-weight:800;display:flex;align-items:center;gap:6px;transform:translateY(12px);transition:.35s var(--ease);box-shadow:0 8px 20px rgba(0,0,0,.3);pointer-events:none}
+.card:hover .ov-btn{transform:translateY(0)}
+.card-body{padding:14px}
+.card-title{font-size:13px;font-weight:600;color:#fff;line-height:1.35;margin-bottom:4px;font-family:'Space Grotesk',sans-serif}
+.card-cat{font-size:10px;color:var(--gold2);letter-spacing:.07em;font-weight:600;margin-bottom:6px}
+.card-hint{font-size:10px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.card.hidden{display:none !important}
+/* SERVICES — completely redesigned */
+.services-intro{text-align:center;max-width:640px;margin:0 auto 36px}
+.services-title{font-family:'Orbitron',sans-serif;font-size:28px;letter-spacing:.12em;color:var(--gold2)}
+.services-sub{color:var(--muted);font-size:12.5px;margin-top:8px;line-height:1.6}
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:800px){.services-grid{grid-template-columns:1fr}}
+.svc{position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(200,171,107,.28);background:linear-gradient(180deg, rgba(16,46,50,.96) 0%, rgba(10,30,34,.98) 100%);padding:26px 24px;transition:.35s var(--ease);isolation:isolate}
+.svc::before{content:"";position:absolute;inset:-1px;border-radius:20px;padding:1px;background:linear-gradient(135deg, transparent 30%, rgba(200,171,107,.35), transparent 70%);mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);mask-composite:exclude;opacity:0;transition:.35s}
+.svc:hover::before{opacity:1}
+.svc:hover{transform:translateY(-6px);border-color:rgba(200,171,107,.45);box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.svc-num{position:absolute;top:18px;right:18px;font-family:'Orbitron',sans-serif;font-size:42px;font-weight:800;letter-spacing:-.04em;color:rgba(200,171,107,.10);line-height:1;transition:.35s}
+.svc:hover .svc-num{color:rgba(200,171,107,.18);transform:scale(1.05)}
+.svc-icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:24px;border:1px solid rgba(200,171,107,.22);background:rgba(200,171,107,.08);color:var(--gold);margin-bottom:16px;transition:.35s}
+.svc:hover .svc-icon{transform:rotate(-6deg) scale(1.06);background:var(--gold);color:var(--dark);border-color:var(--gold);box-shadow:0 10px 24px rgba(200,171,107,.25)}
+.svc h3{font-family:'Space Grotesk',sans-serif;font-size:17px;color:#fff;margin-bottom:8px;letter-spacing:-.02em}
+.svc p{font-size:12.5px;color:#b9cfcc;line-height:1.7}
+.svc ul{list-style:none;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:7px}
+.svc li{font-size:10px;letter-spacing:.06em;color:var(--gold2);border:1px solid rgba(200,171,107,.22);background:rgba(200,171,107,.08);padding:6px 10px;border-radius:100px}
+.svc-img{margin-top:16px;border-radius:12px;overflow:hidden;border:1px solid rgba(200,171,107,.18);height:148px}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.svc:hover .svc-img img{transform:scale(1.06)}
+.svc-cta{margin-top:16px;display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--gold2);border:1px solid rgba(200,171,107,.25);padding:8px 14px;border-radius:100px;transition:.2s}
+.svc:hover .svc-cta{background:var(--gold);color:var(--dark);border-color:var(--gold);transform:translateX(2px)}
+/* about */
+.about-grid{display:grid;grid-template-columns:440px 1fr;gap:36px;align-items:start}
+@media(max-width:960px){.about-grid{grid-template-columns:1fr}}
+.about-photo{border-radius:16px;overflow:hidden;border:1px solid rgba(200,171,107,.35);height:420px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.about-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.about-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top, rgba(0,0,0,.45) 0%, transparent 45%)}
+.about-tag{position:absolute;top:14px;left:14px;background:rgba(7,30,34,.9);border:1px solid var(--gold);color:var(--gold2);padding:6px 10px;border-radius:100px;font-size:10px;font-weight:700;letter-spacing:.06em;z-index:1}
+.about-info{position:absolute;bottom:0;left:0;right:0;padding:16px;z-index:1}
+.about-info b{color:var(--gold2);font-size:13px} .about-info span{color:#fff;font-size:11px}
+.about-text{font-size:13px;color:#c9dbd9;line-height:1.85}
+.about-text h4{color:var(--gold2);font-size:13px;margin:18px 0 8px;font-family:'Space Grotesk',sans-serif}
+.skills{list-style:none}
+.skills li{position:relative;padding-left:18px;margin:8px 0;font-size:13px;color:#e0eeee}
+.skills li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;background:var(--gold);border-radius:50%;box-shadow:0 0 8px rgba(200,171,107,.6)}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.pill{border:1px solid rgba(200,171,107,.35);color:var(--gold2);padding:7px 14px;border-radius:100px;font-size:11px;display:inline-flex;align-items:center;gap:6px;background:rgba(200,171,107,.08)}
+.offer{background:linear-gradient(135deg, rgba(200,171,107,.12), rgba(200,171,107,.04));border:1px solid rgba(200,171,107,.25);border-radius:14px;padding:14px;margin-top:16px;display:flex;gap:12px;align-items:start}
+.offer i{color:var(--gold);margin-top:2px}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.contact-form,.contact-info{background:rgba(10,38,42,.62);border:1px solid rgba(200,171,107,.22);border-radius:16px;padding:24px;backdrop-filter:blur(10px)}
+.contact-form input,.contact-form textarea{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(200,171,107,.22);border-radius:10px;padding:12px 14px;color:#fff;font-size:13px;outline:none;margin-bottom:14px;transition:.2s;font-family:'Poppins',sans-serif}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--gold);background:rgba(255,255,255,.08);box-shadow:0 0 0 3px rgba(200,171,107,.12)}
+.contact-form textarea{height:100px;resize:none}
+.btn-send{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#071e22;border:none;padding:13px;border-radius:100px;font-weight:800;cursor:pointer;transition:.2s}
+.btn-send:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(200,171,107,.32)}
+.info-row{display:flex;gap:12px;align-items:flex-start;margin:12px 0;font-size:12.5px;color:#c9dbd9;line-height:1.5}
+.info-row i{color:var(--gold);margin-top:3px;min-width:16px}
+.socials{display:flex;gap:10px;margin:16px 0}
+.socials a{width:36px;height:36px;border-radius:50%;background:var(--gold);color:#071e22;display:grid;place-items:center;text-decoration:none;font-size:14px;transition:.2s}
+.socials a:hover{transform:translateY(-3px) scale(1.06);background:var(--gold2)}
+.map{border-radius:12px;overflow:hidden;border:1px solid rgba(200,171,107,.22);height:220px;background:#dbe9f0;position:relative}
+.map iframe{width:100%;height:100%;border:0}
+footer{background:rgba(6,28,31,.96);border-top:1px solid rgba(200,171,107,.14);padding:18px 36px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+@media(max-width:600px){footer{padding:16px 18px}}
+.footer-left{font-size:11px;color:#8fb0ad}
+.footer-right{display:flex;gap:10px}
+.footer-right a{width:30px;height:30px;border-radius:50%;border:1px solid rgba(200,171,107,.5);color:var(--gold2);display:grid;place-items:center;font-size:12px;transition:.2s}
+.footer-right a:hover{background:var(--gold);color:#071e22;border-color:var(--gold)}
+.copy{text-align:center;padding:12px;font-size:10px;color:#6f8f8c;background:rgba(6,28,31,.96);border-top:1px solid rgba(255,255,255,.04)}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s var(--ease);will-change:transform,opacity}
+.reveal.in{opacity:1;transform:none}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(12px);display:none;place-items:center;z-index:400;padding:8px;opacity:0;transition:.3s}
+.modal.open{display:grid;opacity:1}
+.modal-window{background:#0f2226;border:1px solid rgba(200,171,107,.35);border-radius:16px;overflow:hidden;max-width:1600px;width:98vw;max-height:98vh;height:96vh;display:flex;flex-direction:column;transform:scale(.97) translateY(8px);transition:.38s var(--ease)}
+.modal.open .modal-window{transform:scale(1) translateY(0)}
+.modal-top{height:44px;background:#0a1e22;border-bottom:1px solid rgba(200,171,107,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px;flex-shrink:0}
+.dots{display:flex;gap:6px}
+.dots span{width:11px;height:11px;border-radius:50%}.dots .r{background:#ff5f56}.dots .y{background:#ffbd2e}.dots .g{background:#27c93f}
+.modal-title{font-size:11px;letter-spacing:.08em;color:var(--gold2);display:flex;align-items:center;gap:8px;font-weight:600}
+.modal-actions{display:flex;gap:8px;align-items:center}
+.icon-btn{width:30px;height:30px;border-radius:50%;border:1px solid rgba(200,171,107,.28);background:transparent;color:var(--gold2);display:grid;place-items:center;cursor:pointer;transition:.2s}
+.icon-btn:hover{background:var(--gold);color:#071e22;border-color:var(--gold)}
+.device-switch{display:flex;gap:4px;background:rgba(255,255,255,.06);padding:3px;border-radius:100px;border:1px solid rgba(200,171,107,.15)}
+.device-switch button{border:none;background:transparent;color:#a9c2c0;padding:6px 10px;border-radius:100px;cursor:pointer;font-size:11px;transition:.2s}
+.device-switch button.active{background:var(--gold);color:#071e22;font-weight:700}
+.demo-body{flex:1;background:#0a1e22;display:flex;justify-content:center;align-items:stretch;overflow:hidden;position:relative;min-height:82vh;height:82vh}
+.demo-body iframe{border:none;width:100%;height:100%;min-height:82vh;transition:opacity .35s;background:#FBF8F3}
+.image-body{flex:1;background:#0a1e22;display:grid;place-items:center;padding:20px;overflow:auto}
+.image-body img{max-width:100%;max-height:78vh;border-radius:12px;transition:transform .35s;cursor:zoom-in;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.image-body img.zoomed{transform:scale(1.65);cursor:zoom-out}
+.image-cap{padding:14px 18px;border-top:1px solid rgba(200,171,107,.15);background:rgba(255,255,255,.03);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:linear-gradient(135deg,var(--gold),var(--gold2));color:#071e22;padding:12px 20px;border-radius:100px;font-size:13px;font-weight:700;transition:.45s var(--ease);z-index:500;opacity:0;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:700px){ .work-layout{flex-direction:column} #filterFill{width:100% !important; position:static !important} }
+.work-layout.filtered{grid-template-columns:1fr 360px !important}
+.work-layout.filtered .work-grid{column-count:2}
+@media(max-width:700px){ .work-layout{grid-template-columns:1fr} .work-layout.filtered{grid-template-columns:1fr} #filterFill{position:static !important} }
+@media(max-width:640px){ .work-layout .work-grid{column-count:1} }
+.work-layout.filtered{grid-template-columns:1fr 380px !important}
+.work-layout.filtered .work-grid{column-count:2 !important}
+#filterFill{width:380px !important}
+@media(max-width:700px){ #filterFill{position:static !important; transform:none !important; width:100% !important; margin-top:18px !important; right:auto !important; top:auto !important} }
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<div id="preloader"><div style="text-align:center"><div class="pre-logo"><span class="b">&lt;</span>JD<span class="b">&gt;</span><span class="rocket"><i class="fa-solid fa-rocket"></i></span></div><div style="font-family:'Space Grotesk',sans-serif;letter-spacing:.18em;font-size:10px;color:var(--gold2);margin-top:4px">JD GRAPHICS</div><div class="pre-bar"><span></span></div><div style="font-size:10px;color:#7fa8a3;margin-top:8px;letter-spacing:.08em">Crafting elegance…</div></div></div>
+<div class="bg-fixed"></div>
+<div class="bg-waves" aria-hidden="true">
+  <div class="wave wave-top"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="height:220px"><path d="M -20 120 C 180 40, 320 180, 520 120 S 780 40, 980 110 S 1250 200, 1480 90" fill="none" stroke="#0f2f34" stroke-width="22" opacity="0.9"/><path d="M -20 145 C 180 65, 320 205, 520 145 S 780 65, 980 135 S 1250 225, 1480 115" fill="none" stroke="#c8ab6b" stroke-width="1.6" opacity="0.9"/><path d="M -20 155 C 180 75, 320 215, 520 155 S 780 75, 980 145 S 1250 235, 1480 125" fill="none" stroke="#c8ab6b" stroke-width="1" opacity="0.55"/></svg></div>
+  <div class="wave wave-mid"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="height:240px"><path d="M -20 140 C 200 60, 380 220, 600 150 S 860 40, 1080 120 S 1300 220, 1480 100" fill="none" stroke="#0f2f34" stroke-width="26" opacity="0.95"/><path d="M -20 165 C 200 85, 380 245, 600 175 S 860 65, 1080 145 S 1300 245, 1480 125" fill="none" stroke="#c8ab6b" stroke-width="1.4"/><path d="M -20 175 C 200 95, 380 255, 600 185 S 860 75, 1080 155 S 1300 255, 1480 135" fill="none" stroke="rgba(200,171,107,0.6)" stroke-width="1"/></svg></div>
+  <div class="wave wave-bot"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" style="height:260px"><path d="M -20 100 C 180 180, 380 40, 620 110 S 900 220, 1100 140 S 1320 60, 1480 120" fill="none" stroke="#0f2f34" stroke-width="28" opacity="0.9"/><path d="M -20 125 C 180 205, 380 65, 620 135 S 900 245, 1100 165 S 1320 85, 1480 145" fill="none" stroke="#c8ab6b" stroke-width="1.4"/></svg></div>
+</div>
+<div class="cursor-glow" id="glow"></div>
+
+<header id="header">
+  <div class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <div class="logo-mark"><span class="b">&lt;</span><span class="jd">JD</span><span class="b">&gt;</span><span class="rocket"><i class="fa-solid fa-rocket"></i></span></div>
+    <div><div class="logo-text">JD GRAPHICS</div><div class="logo-sub">CREATIVE STUDIO</div></div>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav id="nav">
+    <a href="#home" class="active">HOME</a>
+    <a href="#work">WORK</a>
+    <a href="#services">SERVICES</a>
+    <a href="#about">ABOUT</a>
+    <a href="#contact">CONTACT</a>
+    <a href="#contact" class="hire-nav" style="background:linear-gradient(135deg,var(--gold),var(--gold2));color:#071e22;border-color:transparent;font-weight:800;box-shadow:0 6px 16px rgba(200,171,107,.25)"><i class="fa-solid fa-bolt"></i> HIRE ME</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <div class="eyebrow reveal"><i class="fa-solid fa-circle"></i> AVAILABLE FOR NEW PROJECTS — FAST & FRIENDLY</div>
+    <h1 class="reveal"><span class="line"><span>Crafting</span></span> <span class="line"><span><em>Elegant Digital</em></span></span> <span class="line"><span>Experiences.</span></span></h1>
+    <p class="sub reveal">I’m <b>Janidu</b> — a fresh designer from Colombo crafting <span>frontend websites, logos, posters, banners & art</span> with clean, modern elegance. <b style="color:var(--gold2)">Be among the first to try — fresh vision, dedicated craft, and a showcase-worthy result</b> built around you.</p>
+    <div class="hero-cta reveal">
+      <button class="btn-primary" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'})"><i class="fa-solid fa-compass"></i> Explore Work — Try Live Demos</button>
+      <button class="btn-primary" style="background:#fff;color:#071e22" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"><i class="fa-solid fa-bolt"></i> Hire Me</button>
+      <button class="btn-ghost" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"><i class="fa-solid fa-paper-plane"></i> Start a Project</button>
+    </div>
+    <div class="hero-meta reveal">
+      <span class="meta"><i class="fa-solid fa-bolt"></i> Quick turnaround</span>
+      <span class="meta"><i class="fa-solid fa-rotate"></i> Unlimited revisions</span>
+      <span class="meta"><i class="fa-solid fa-location-dot"></i> Colombo • Worldwide</span>
+    </div>
+  </div>
+  <div class="hero-visual reveal">
+    <div class="browser h-ceylon" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'}); setTimeout(()=>document.querySelector('.filters-wrap button[data-filter=&quot;websites&quot;]')?.click(),380);">
+      <div class="b-top"><span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span><span class="b-title">CEYLON ORIGIN — Organic Exports</span></div>
+      <div class="b-body" style="height:154px"><img loading="eager" decoding="async" src="web%202%20card.jpg" alt="Ceylon Origin preview"></div>
+    </div>
+    <div class="browser h-fashion" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'}); setTimeout(()=>document.querySelector('.filters-wrap button[data-filter=&quot;art&quot;]')?.click(),380);">
+      <div class="b-top"><span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span><span class="b-title">Fashion Magazine Cover — Editorial</span></div>
+      <div class="b-body" style="height:292px"><img loading="eager" decoding="async" src="fasion%20magazin%20cover.jpg" alt="Fashion Magazine Cover preview" style="object-fit:cover"></div>
+    </div>
+    <div class="browser h-music" onclick="document.getElementById('work').scrollIntoView({behavior:'smooth'}); setTimeout(()=>document.querySelector('.filters-wrap button[data-filter=&quot;art&quot;]')?.click(),380);">
+      <div class="b-top"><span class="b-dot r"></span><span class="b-dot y"></span><span class="b-dot g"></span><span class="b-title">Music Cover — Album Art</span></div>
+      <div class="b-body" style="height:148px"><img loading="eager" decoding="async" src="music%20cover.jpg" alt="Music Cover preview" style="object-fit:cover"></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:24px;position:relative">
+  <div class="section-head reveal" style="text-align:center;margin-bottom:28px">
+    <div class="section-title" style="font-family:'Orbitron',sans-serif;font-size:28px;letter-spacing:.12em;color:var(--gold2)">[WORK]</div>
+    <div class="section-sub" style="color:var(--muted);font-size:12px;margin-top:6px">Filter — <b style="color:var(--gold2)">websites are fully interactive with live hover</b> • card auto-fits image, vertical never pushes neighbors</div>
+  </div>
+  <div class="filters-wrap reveal">
+    <button data-filter="all" class="active">ALL WORK</button>
+    <button data-filter="websites">WEBSITES — LIVE</button>
+    <button data-filter="logo">LOGOS</button>
+    <button data-filter="graphic">GRAPHIC</button>
+    <button data-filter="art">ARTWORK</button>
+  </div>
+  <div class="work-layout" id="workLayout" style="display:grid;grid-template-columns:1fr;gap:18px;align-items:start">
+  <div class="work-grid reveal" style="min-width:0;max-width:100%">
+      <!-- Rearranged order — mixed for creativity showcase -->
+      <div class="card" data-category="websites" data-demo="web1">
+        <div class="card-img"><span class="card-badge"><span class="live-dot"></span> LIVE — PIXEL MARKET</span><img loading="lazy" decoding="async" src="web%201%20card.jpg" alt="Pixel Market"><div class="card-overlay"><span class="ov-btn"><i class="fa-solid fa-up-right-from-square"></i> Open Live</span></div></div>
+        <div class="card-body"><div class="card-title">PIXEL MARKET — Curated Store</div><div class="card-cat">E-Commerce • 127 objects</div></div>
+      </div>
+      <div class="card" data-category="graphic" data-img="brewburry%20cafe.jpg" data-title="Brewburry Cafe — Brand">
+        <div class="card-img"><span class="card-badge">GRAPHIC</span><img loading="lazy" decoding="async" src="brewburry%20cafe.jpg" alt="Brewburry Cafe"><div class="card-overlay"><span class="ov-btn">View Large</span></div></div>
+        <div class="card-body"><div class="card-title">Brewburry Cafe — Brand & Menu</div><div class="card-cat">Graphic • Cafe Branding</div></div>
+      </div>
+      <div class="card" data-category="art" data-img="the%20last%20signal%20movie%20cover%20art.jpg" data-title="The Last Signal — Movie Cover">
+        <div class="card-img"><span class="card-badge">ART • VERTICAL</span><img loading="lazy" decoding="async" src="the%20last%20signal%20movie%20cover%20art.jpg" alt="The Last Signal" style="object-fit:contain;background:#07070a"><div class="card-overlay"><span class="ov-btn">View Poster</span></div></div>
+        <div class="card-body"><div class="card-title">The Last Signal — Movie Cover</div><div class="card-cat">Artwork • Cinema • Vertical</div></div>
+      </div>
+      <div class="card" data-category="logo" data-img="zen%20garden.jpg" data-title="Zen Garden — Minimal">
+        <div class="card-img"><span class="card-badge">LOGO</span><img loading="lazy" decoding="async" src="zen%20garden.jpg" alt="Zen Garden"><div class="card-overlay"><span class="ov-btn">Enlarge</span></div></div>
+        <div class="card-body"><div class="card-title">Zen Garden — Minimal & Natural</div><div class="card-cat">Logo • Zen • Organic</div></div>
+      </div>
+      <div class="card" data-category="websites" data-demo="web2">
+        <div class="card-img"><span class="card-badge" style="background:#0E2417;color:#FBF8F3;border-color:#0E2417"><span class="live-dot"></span> LIVE — CEYLON ORIGIN</span><img loading="lazy" decoding="async" src="web%202%20card.jpg" alt="Ceylon Origin"><div class="card-overlay"><span class="ov-btn"><i class="fa-solid fa-seedling"></i> Open Live</span></div></div>
+        <div class="card-body"><div class="card-title">CEYLON ORIGIN — Organic Exports</div><div class="card-cat">Export • Tea & Spices</div></div>
+      </div>
+      <div class="card" data-category="art" data-img="music%20cover.jpg" data-title="Music Cover — Album Art">
+        <div class="card-img"><span class="card-badge">ART</span><img loading="lazy" decoding="async" src="music%20cover.jpg" alt="Music Cover"><div class="card-overlay"><span class="ov-btn">View Artwork</span></div></div>
+        <div class="card-body"><div class="card-title">Music Cover — Album Art</div><div class="card-cat">Artwork • Music • Square</div></div>
+      </div>
+      <div class="card" data-category="logo" data-img="solar.jpg" data-title="Solar — Energy">
+        <div class="card-img"><span class="card-badge">LOGO</span><img loading="lazy" decoding="async" src="solar.jpg" alt="Solar"><div class="card-overlay"><span class="ov-btn">Enlarge</span></div></div>
+        <div class="card-body"><div class="card-title">Solar — Energy & Innovation</div><div class="card-cat">Logo • Solar</div></div>
+      </div>
+      <div class="card" data-category="graphic" data-img="business%20card.jpg" data-title="Business Card — Corporate">
+        <div class="card-img"><span class="card-badge">GRAPHIC</span><img loading="lazy" decoding="async" src="business%20card.jpg" alt="Business Card"><div class="card-overlay"><span class="ov-btn">Enlarge</span></div></div>
+        <div class="card-body"><div class="card-title">Business Card — Corporate Identity</div><div class="card-cat">Graphic • Minimal • Print</div></div>
+      </div>
+      <div class="card" data-category="websites" data-demo="web3">
+        <div class="card-img"><span class="card-badge" style="background:#7c3aed;color:#fff;border-color:#7c3aed"><span class="live-dot" style="background:#fff"></span> LIVE — NEXUS</span><img loading="lazy" decoding="async" src="web%203%20card.jpg" alt="Nexus"><div class="card-overlay"><span class="ov-btn"><i class="fa-solid fa-play"></i> Open Live</span></div></div>
+        <div class="card-body"><div class="card-title">NEXUS — Creative OS</div><div class="card-cat">SaaS • Analytics • Automation</div></div>
+      </div>
+      <div class="card" data-category="art" data-img="fasion%20magazin%20cover.jpg" data-title="Fashion Magazine Cover — Editorial">
+        <div class="card-img"><span class="card-badge">ART • VERTICAL</span><img loading="lazy" decoding="async" src="fasion%20magazin%20cover.jpg" alt="Fashion Magazine" style="object-fit:contain;background:#0f0f0f"><div class="card-overlay"><span class="ov-btn">Enlarge Cover</span></div></div>
+        <div class="card-body"><div class="card-title">Fashion Magazine Cover — Editorial</div><div class="card-cat">Artwork • Magazine • Vertical</div></div>
+      </div>
+      <div class="card" data-category="logo" data-img="aurora.jpg" data-title="Aurora — Luxury Monogram">
+        <div class="card-img"><span class="card-badge">LOGO</span><img loading="lazy" decoding="async" src="aurora.jpg" alt="Aurora" style="object-position:50% 32%"><div class="card-overlay"><span class="ov-btn">Enlarge</span></div></div>
+        <div class="card-body"><div class="card-title">Aurora — Luxury Monogram</div><div class="card-cat">Logo • Gold & Elegant</div></div>
+      </div>
+      <div class="card" data-category="graphic" data-img="quantum%20cells.jpg" data-title="Quantum Cells — Stationery">
+        <div class="card-img"><span class="card-badge">GRAPHIC</span><img loading="lazy" decoding="async" src="quantum%20cells.jpg" alt="Quantum Cells"><div class="card-overlay"><span class="ov-btn">View Large</span></div></div>
+        <div class="card-body"><div class="card-title">Quantum Cells — Lab Stationery</div><div class="card-cat">Graphic • Science</div></div>
+      </div>
+      <div class="card" data-category="art" data-img="sneaker%20product%20launch%20art.jpg" data-title="Sneaker Launch — Product Art">
+        <div class="card-img"><span class="card-badge">ART</span><img loading="lazy" decoding="async" src="sneaker%20product%20launch%20art.jpg" alt="Sneaker Launch"><div class="card-overlay"><span class="ov-btn">Enlarge</span></div></div>
+        <div class="card-body"><div class="card-title">Sneaker Launch — Product Art</div><div class="card-cat">Artwork • Sneaker • Launch</div></div>
+      </div>
+      <div class="card" data-category="websites" data-demo="web4">
+        <div class="card-img"><span class="card-badge" style="background:#FFE600;color:#000;border-color:#FFE600"><span class="live-dot" style="background:#000"></span> LIVE — NOVA PANEL</span><img loading="lazy" decoding="async" src="web%204%20card.jpg" alt="Nova Panel"><div class="card-overlay"><span class="ov-btn"><i class="fa-solid fa-book"></i> Open Live</span></div></div>
+        <div class="card-body"><div class="card-title">NOVA PANEL — Comics Atelier</div><div class="card-cat">Library • 12k issues • 60fps reader</div></div>
+      </div>
+      <div class="card" data-category="logo" data-img="echo.jpg" data-title="Echo — Modern Audio">
+        <div class="card-img"><span class="card-badge">LOGO</span><img loading="lazy" decoding="async" src="echo.jpg" alt="Echo"><div class="card-overlay"><span class="ov-btn">Enlarge</span></div></div>
+        <div class="card-body"><div class="card-title">Echo — Modern Audio</div><div class="card-cat">Logo • Audio • Vibrant</div></div>
+      </div>
+      <div class="card" data-category="graphic" data-img="fasion%20banner.jpg" data-title="Fashion Banner — Retail Promo">
+        <div class="card-img"><span class="card-badge">GRAPHIC</span><img loading="lazy" decoding="async" src="fasion%20banner.jpg" alt="Fashion Banner"><div class="card-overlay"><span class="ov-btn">Enlarge</span></div></div>
+        <div class="card-body"><div class="card-title">Fashion Banner — Retail Promo</div><div class="card-cat">Graphic • Banner • Fashion</div></div>
+      </div>
+      <div class="cta-card" style="break-inside:avoid">
+        <div style="display:flex;gap:12px;align-items:center;margin-bottom:14px">
+          <div style="width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));display:grid;place-items:center;color:#071e22;font-size:16px"><i class="fa-solid fa-handshake-angle"></i></div>
+          <div><div data-cta-title style="font-size:12px;color:var(--gold2);font-weight:800">Let's Create Together ✨</div><div style="font-size:10px;color:var(--muted)">More work coming soon</div></div>
+        </div>
+        <div class="info-row"><i class="fa-solid fa-phone"></i> <a href="https://wa.me/94782391940" target="_blank" rel="noopener" style="color:#c9dbd9;text-decoration:none">+94782391940 <span style="color:var(--gold);font-size:10px">• WhatsApp</span></a></div>
+        <div class="info-row"><i class="fa-solid fa-envelope"></i> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jdgraphics2k26@outlook.com" target="_blank" rel="noopener" style="color:#c9dbd9;text-decoration:none">jdgraphics2k26@outlook.com</a> <a href="mailto:jdgraphics2k26@outlook.com" style="color:var(--gold);font-size:10px;text-decoration:none;margin-left:4px">[mailto]</a></div>
+        <div class="info-row"><i class="fa-solid fa-location-dot"></i> Colombo, Sri Lanka • Worldwide</div>
+        <div class="socials"><a href="https://www.instagram.com/jdgraphics2k26/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://x.com/jdgraphics2k26" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a><a href="https://www.linkedin.com/in/janidu-dinusara-076b50431" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></div>
+        <button class="btn-send" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me — Start Today</button>
+        <p style="font-size:10px;color:#7fa8a3;text-align:center;margin-top:8px">Starter-friendly • No agency fees</p>
+      </div>
+  </div>
+  <div id="filterFill" class="filter-fill-card" style="display:none;width:360px;position:absolute;right:32px;top:50%;transform:translateY(-50%);background:linear-gradient(180deg, rgba(16,46,50,.98) 0%, rgba(10,30,34,.99) 100%);border:1px solid rgba(200,171,107,.35);border-radius:20px;padding:24px;box-shadow:0 20px 50px rgba(0,0,0,.35);backdrop-filter:blur(12px)">
+    <div style="display:flex;gap:12px;align-items:center;margin-bottom:16px">
+      <div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));display:grid;place-items:center;color:#071e22;font-size:18px;flex-shrink:0"><i class="fa-solid fa-handshake-angle"></i></div>
+      <div><div id="filterFillTitle" style="font-size:14px;color:var(--gold2);font-weight:800;line-height:1.2">Love the Websites?</div><div style="font-size:11px;color:var(--muted)">Available now — let's build yours</div></div>
+    </div>
+    <p id="filterFillDesc" style="font-size:12.5px;color:#c9dbd9;line-height:1.7;margin-bottom:16px">You filtered <b style="color:#fff">Websites</b> — these 4 live demos are fully interactive. Want one like this for your brand?</p>
+    <div class="info-row"><i class="fa-solid fa-phone"></i> <a href="https://wa.me/94782391940" target="_blank" style="color:#c9dbd9;text-decoration:none">+94782391940 • WhatsApp</a></div>
+    <div class="info-row"><i class="fa-solid fa-envelope"></i> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jdgraphics2k26@outlook.com" target="_blank" style="color:#c9dbd9;text-decoration:none">jdgraphics2k26@outlook.com</a></div>
+    <div class="info-row"><i class="fa-solid fa-location-dot"></i> Colombo • Worldwide • Fast turnaround</div>
+    <div class="socials"><a href="https://wa.me/94782391940" target="_blank" style="background:#25D366"><i class="fab fa-whatsapp"></i></a><a href="https://www.instagram.com/jdgraphics2k26/" target="_blank" rel="noopener" style="background:var(--gold)"><i class="fab fa-instagram"></i></a><a href="https://x.com/jdgraphics2k26" target="_blank" rel="noopener" style="background:var(--gold)"><i class="fab fa-x-twitter"></i></a><a href="https://www.linkedin.com/in/janidu-dinusara-076b50431" target="_blank" rel="noopener" style="background:var(--gold)"><i class="fab fa-linkedin"></i></a></div>
+    <div style="display:grid;gap:10px;margin-top:16px">
+      <button class="btn-send" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" style="padding:14px"><i class="fa-solid fa-bolt"></i> Hire Me — Start Project</button>
+      <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" style="background:transparent;border:1px solid rgba(200,171,107,.35);color:var(--gold2);padding:12px;border-radius:100px;font-weight:700;cursor:pointer"><i class="fa-solid fa-paper-plane"></i> Contact Me</button>
+    </div>
+    <div style="margin-top:14px;padding:12px;background:rgba(200,171,107,.08);border:1px solid rgba(200,171,107,.15);border-radius:12px;display:flex;gap:10px;align-items:center">
+      <i class="fa-solid fa-gift" style="color:var(--gold)"></i>
+      <div style="font-size:11px;color:#d7ecea"><b style="color:var(--gold2)">Be First Offer</b><br>Founder pricing + free extra concept for first clients</div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section id="services" style="position:relative">
+  <div class="section-head reveal" style="text-align:center;margin-bottom:36px">
+    <div class="section-title" style="font-family:'Orbitron',sans-serif;font-size:28px;letter-spacing:.12em;color:var(--gold2)">[SERVICES]</div>
+    <div class="section-sub" style="color:var(--muted);font-size:13px;margin-top:8px;max-width:640px;margin-left:auto;margin-right:auto">Not just services — superpowers. Hover, tilt, and feel the craft.</div>
+  </div>
+  <div class="services-grid reveal">
+    <div class="svc" data-tilt data-filter="websites" style="cursor:pointer">
+      <div class="svc-num">01</div>
+      <div class="svc-icon"><i class="fa-solid fa-code"></i></div>
+      <h3>Frontend Web Development</h3>
+      <p>Pixel-perfect, 60fps, mobile-first. React, HTML/CSS/JS, Figma to live — test the demos above.</p>
+      <ul><li>React</li><li>Next.js</li><li>Animations</li><li>Responsive</li></ul>
+      <div class="svc-img"><img loading="lazy" decoding="async" src="web%201%20card.jpg" alt="Web dev"></div>
+      <div class="svc-cta">Try live demos →</div>
+    </div>
+    <div class="svc" data-tilt data-filter="logo" style="cursor:pointer">
+      <div class="svc-num">02</div>
+      <div class="svc-icon" style="background:rgba(200,171,107,.14);color:var(--gold)"><i class="fa-solid fa-pen-nib"></i></div>
+      <h3>Logo Designing — Zen Garden Minimal</h3>
+      <p>Minimal, memorable logos built to last — from sketch to full brand kit. Zen Garden shows clean, natural balance crafted for wellness brands, with wordmark, monogram & guidelines.</p>
+      <ul><li>Logo</li><li>Branding</li><li>Wordmark</li><li>Monogram</li></ul>
+      <div class="svc-img"><img loading="lazy" decoding="async" src="zen%20garden.jpg" alt="Zen Garden — Minimal & Natural logo example" style="object-fit:cover"></div>
+      <div class="svc-cta">View logos →</div>
+    </div>
+    <div class="svc" data-tilt data-filter="graphic" style="cursor:pointer">
+      <div class="svc-num">03</div>
+      <div class="svc-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+      <h3>Graphic Design</h3>
+      <p>Posters, banners, packaging that stops thumbs.</p>
+      <ul><li>Posters</li><li>Banners</li><li>Packaging</li><li>Social</li></ul>
+      <div class="svc-img"><img loading="lazy" decoding="async" src="brewburry%20cafe.jpg" alt="Brewburry Cafe — Graphic Design" style="object-fit:cover"></div>
+      <div class="svc-cta">View graphics →</div>
+    </div>
+    <div class="svc" data-tilt data-filter="art" style="cursor:pointer">
+      <div class="svc-num">04</div>
+      <div class="svc-icon" style="background:linear-gradient(135deg,#ff7a18,#ffb347);color:#fff;border:none"><i class="fa-solid fa-palette"></i></div>
+      <h3>Digital Art & Postcards</h3>
+      <p>Magazine covers, music art, sneakers, cinema — surreal, collectible, print-ready.</p>
+      <ul><li>Magazine</li><li>Album</li><li>Poster</li><li>Print</li></ul>
+      <div class="svc-img"><img loading="lazy" decoding="async" src="fasion%20magazin%20cover.jpg" alt="Art"></div>
+      <div class="svc-cta">Explore artworks →</div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-head reveal" style="text-align:center;margin-bottom:36px">
+    <div class="section-title" style="font-family:'Orbitron',sans-serif;font-size:28px;letter-spacing:.12em;color:var(--gold2)">[ABOUT]</div>
+    <div class="section-sub" style="color:var(--muted);font-size:12px">The person behind the pixels</div>
+  </div>
+  <div class="about-grid reveal">
+    <div class="about-photo">
+      <span class="about-tag"><i class="fa-solid fa-sparkles"></i> FRESH TALENT</span>
+      <img src="Creator.jpg" alt="Janidu D. — Creator" loading="eager" onerror="this.src='Creator.png'">
+      <div class="about-info"><b>Janidu D. — Designer</b><br><span>Frontend • Graphic • Artist — Colombo</span></div>
+    </div>
+    <div class="about-text">
+      <p>Hey, I’m <b style="color:#fff">Janidu</b> — a self-taught creative from Colombo who fell in love with pixels. <b style="color:var(--gold2)">Be the first to experience my craft — fresh perspective, dedicated process, and a result we’ll both be proud to showcase.</b></p>
+      <p style="margin-top:12px">Why start with me? You get <b style="color:var(--gold2)">fresh eyes, full dedication, instant replies and founder-friendly pricing</b> — plus early-client perks. Your project becomes a featured piece, so I refine until you love every detail.</p>
+      <p style="margin-top:12px;color:#8fb0ad;font-style:italic">“Elegant, timeless, and unmistakably you.”</p>
+      <h4>Tools I use</h4>
+      <ul class="skills">
+        <li>Frontend — HTML5, CSS3, JavaScript, React, Figma, Responsive Design</li>
+        <li>Graphic & Logo — Photoshop, Illustrator, InDesign</li>
+        <li>Art — Digital painting, posters, banners, social media kits</li>
+        <li>Promise — quick learner, reliable, unlimited revisions for first clients</li>
+      </ul>
+      <div class="pills"><span class="pill"><i class="fa-solid fa-seedling"></i> Fresh — no template copy</span><span class="pill"><i class="fa-solid fa-bolt"></i> Fast turnaround</span><span class="pill"><i class="fa-solid fa-heart"></i> Worldwide remote</span></div>
+      <div class="offer"><i class="fa-solid fa-gift"></i><div><div style="font-size:11px;color:var(--gold2);font-weight:800">Early-client offer — Be First</div><div style="font-size:12px;color:#d7ecea;margin-top:4px">Founder pricing + free extra logo concept or social banner for my first clients.</div></div></div>
+      <button class="btn-primary" style="margin-top:16px;width:100%;justify-content:center" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})"><i class="fa-solid fa-bolt"></i> Hire Me — Be First to Try</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head reveal" style="text-align:center;margin-bottom:36px">
+    <div class="section-title" style="font-family:'Orbitron',sans-serif;font-size:28px;letter-spacing:.12em;color:var(--gold2)">[CONTACT]</div>
+    <div class="section-sub" style="color:var(--muted);font-size:12px">Have an idea? I reply within 24 hours — personally</div>
+  </div>
+  <div class="contact-grid reveal">
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <input type="text" id="c_name" placeholder="Your name" required>
+      <input type="email" id="c_email" placeholder="Your email address" required>
+      <input type="tel" id="c_phone" placeholder="Phone (optional)">
+      <textarea id="c_msg" placeholder="Tell me about your project — website, logo, poster, art?" required></textarea>
+      <button type="submit" class="btn-send">Send via Email — Let's Build ✨</button>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">
+        <a href="https://wa.me/94782391940?text=Hello%20JD%20Graphics!%20I%20want%20to%20discuss%20a%20project." target="_blank" style="background:#25D366;color:#fff;padding:11px;border-radius:100px;text-align:center;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;gap:6px"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=jdgraphics2k26@outlook.com" target="_blank" style="background:#fff;color:#071e22;padding:11px;border-radius:100px;text-align:center;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #ddd"><i class="fa-solid fa-envelope"></i> Gmail</a>
+      </div>
+      <p style="font-size:10px;color:#8fb0ad;text-align:center;margin-top:10px">Sends to <b style="color:var(--gold2)">jdgraphics2k26@outlook.com</b> • WhatsApp <b style="color:#25D366">+94782391940</b></p>
+    </form>
+    <div class="contact-info">
+      <div class="info-row"><i class="fa-solid fa-phone"></i><span><a href="https://wa.me/94782391940" target="_blank" style="color:#c9dbd9;text-decoration:none">+94782391940</a> <a href="https://wa.me/94782391940" target="_blank" style="background:#25D366;color:#fff;padding:4px 8px;border-radius:20px;font-size:10px;font-weight:700;text-decoration:none;margin-left:6px"><i class="fab fa-whatsapp"></i> Chat</a></span></div>
+      <div class="info-row"><i class="fa-solid fa-envelope"></i><span><a href="https://mail.google.com/mail/?view=cm&fs=1&to=jdgraphics2k26@outlook.com" target="_blank" style="color:#c9dbd9;text-decoration:none">jdgraphics2k26@outlook.com</a></span></div>
+      <div class="info-row"><i class="fa-solid fa-location-dot"></i><span>Colombo, Sri Lanka<br><span style="color:#8fb0ad;font-size:11px">Available remotely worldwide</span></span></div>
+      <div class="socials"><a href="https://www.instagram.com/jdgraphics2k26/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://x.com/jdgraphics2k26" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a><a href="https://www.linkedin.com/in/janidu-dinusara-076b50431" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></div>
+      <div class="map"><iframe src="https://www.google.com/maps?q=Colombo,Sri+Lanka&z=7&output=embed" loading="lazy"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left"><div><i class="fa-solid fa-phone" style="color:var(--gold)"></i> <a href="https://wa.me/94782391940" target="_blank" style="color:#8fb0ad;text-decoration:none">+94782391940</a> &nbsp; <i class="fa-solid fa-envelope" style="color:var(--gold)"></i> <a href="mailto:jdgraphics2k26@outlook.com" style="color:#8fb0ad;text-decoration:none">jdgraphics2k26@outlook.com</a></div><div style="margin-top:4px;opacity:.7">Built with passion in Colombo — every pixel hand-crafted</div></div>
+  <div class="footer-right"><a href="https://www.instagram.com/jdgraphics2k26/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://x.com/jdgraphics2k26" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a><a href="https://www.linkedin.com/in/janidu-dinusara-076b50431" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a></div>
+</footer>
+<div class="copy">© 2026 JD GRAPHICS — Starting fresh. All work is my own learning projects. Let's make your project the next showcase.</div>
+
+<div id="demoModal" class="modal" onclick="if(event.target===this)closeDemo()">
+  <div class="modal-window">
+    <div class="modal-top">
+      <div style="display:flex;align-items:center;gap:10px"><div class="dots"><span class="r"></span><span class="y"></span><span class="g"></span></div><span class="modal-title"><i class="fa-solid fa-globe"></i> <span id="demoTitle">Live Demo</span></span></div>
+      <div class="modal-actions">
+        <div class="device-switch" id="deviceSwitch">
+          <button class="active" onclick="setDevice('desktop',this)">Desktop</button>
+          <button onclick="setDevice('tablet',this)">Tablet</button>
+          <button onclick="setDevice('mobile',this)">Phone</button>
+        </div>
+        <button class="icon-btn" onclick="closeDemo()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+    <div class="demo-body" id="demoBody"><div id="demoLoader" style="position:absolute;inset:0;background:#0a1e22;display:grid;place-items:center;z-index:2"><div style="text-align:center;color:#c8ab6b"><i class="fa-solid fa-circle-notch fa-spin" style="font-size:28px"></i><div style="margin-top:10px;font-family:Space Grotesk,sans-serif;font-weight:700;letter-spacing:.08em;font-size:12px;color:#fff">LOADING LIVE DEMO…</div></div></div><iframe id="demoFrame" title="Live website demo" loading="lazy"></iframe></div>
+    <div style="padding:10px 14px;background:rgba(200,171,107,.08);border-top:1px solid rgba(200,171,107,.15);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <span style="font-size:11px;color:#a9c2c0">Scroll, click buttons, add to cart — it's a real testable site. Try all device sizes.</span>
+      <button class="btn-primary" style="padding:8px 16px;font-size:11px" onclick="closeDemo()">Close</button>
+    </div>
+  </div>
+</div>
+
+<div id="imageModal" class="modal" onclick="if(event.target===this)closeImage()">
+  <div class="modal-window" style="max-height:96vh">
+    <div class="modal-top">
+      <div class="modal-title"><i class="fa-solid fa-image"></i> <span id="imgTitle">Artwork</span></div>
+      <div class="modal-actions">
+        <button class="icon-btn" onclick="document.getElementById('modalImg').classList.toggle('zoomed')"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+        <button class="icon-btn" onclick="closeImage()"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+    </div>
+    <div class="image-body"><img id="modalImg" src="" alt="" onclick="this.classList.toggle('zoomed')"></div>
+    <div class="image-cap"><div><h4 id="imgCapTitle">Title</h4><p>Click image to zoom</p></div><button class="btn-ghost" style="padding:8px 16px" onclick="closeImage()">Close</button></div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+const header=document.getElementById('header'), progress=document.getElementById('progress'), glow=document.getElementById('glow');
+let ticking=false;
+function onScroll(){
+  const h=document.documentElement; const scrolled=(h.scrollTop/(h.scrollHeight-h.clientHeight))*100;
+  progress.style.width=scrolled+'%';
+  header.classList.toggle('scrolled', window.scrollY>18);
+  const secs=['home','work','services','about','contact'];
+  let cur='home';
+  const scrollPos=window.scrollY+150;
+  secs.forEach(id=>{const el=document.getElementById(id); if(el && scrollPos>=el.offsetTop) cur=id;});
+  if((window.innerHeight+window.scrollY)>=document.body.offsetHeight-60) cur='contact';
+  document.querySelectorAll('nav a').forEach(a=>{ if(a.classList.contains('hire-nav')) return; a.classList.toggle('active', a.getAttribute('href')==='#'+cur); });
+  ticking=false;
+}
+window.addEventListener('scroll',()=>{ if(!ticking){ requestAnimationFrame(onScroll); ticking=true; }},{passive:true});
+window.addEventListener('mousemove',e=>{
+  const nx=(e.clientX/window.innerWidth-.5), ny=(e.clientY/window.innerHeight-.5);
+  document.querySelectorAll('.bg-waves .wave').forEach((w,i)=>{ w.style.transform=`translate(${nx*(10+i*6)}px, ${ny*(6+i*4)}px) rotate(${-1.5+i*.5}deg)`; });
+  glow.style.left=e.clientX+'px'; glow.style.top=e.clientY+'px'; glow.classList.add('on');
+},{passive:true});
+window.addEventListener('load',()=>{ setTimeout(()=>document.getElementById('preloader').classList.add('hide'), 500); onScroll(); });
+// hamburger
+const ham=document.getElementById('hamburger'), nav=document.getElementById('nav');
+ham.addEventListener('click',()=>{ nav.classList.toggle('open'); ham.setAttribute('aria-expanded', nav.classList.contains('open')); });
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open'); ham.setAttribute('aria-expanded','false')}));
+// filter - keep DOM, no unload
+const filterBtns=document.querySelectorAll('.filters-wrap button');
+const cards=document.querySelectorAll('.work-grid .card');
+const ctaCard=document.querySelector('.work-grid .cta-card');
+function applyFilter(f){
+  filterBtns.forEach(b=>b.classList.toggle('active', b.dataset.filter===f));
+  let visible=0;
+  cards.forEach(c=>{
+    const show=f==='all'||c.dataset.category===f;
+    c.classList.toggle('hidden',!show);
+    if(show){ visible++; c.style.animation='none'; c.offsetHeight; c.style.animation='pop .38s var(--ease)'; }
+  });
+  // Fill right-hand side gap — ABSOLUTE to the right, never under
+  const fill=document.getElementById('filterFill');
+  const ctaCard=document.querySelector('.work-grid .cta-card');
+  if(f!=='all'){
+    if(fill){
+      fill.style.display='block';
+      fill.style.opacity='1';
+      // ensure it stays on right, not under, even on narrow screens via absolute
+      if(window.innerWidth<=900){
+        fill.style.position='static';
+        fill.style.transform='none';
+        fill.style.width='100%';
+        fill.style.marginTop='18px';
+      } else {
+        fill.style.position='absolute';
+        fill.style.right='32px';
+        fill.style.top='50%';
+        fill.style.transform='translateY(-50%)';
+        fill.style.width='360px';
+        fill.style.marginTop='0';
+      }
+    }
+    if(ctaCard) ctaCard.style.display='none';
+    const labelMap={websites:'Websites',logo:'Logos',graphic:'Graphics',art:'Artworks'};
+    const descMap={
+      websites:'You filtered <b style="color:#fff">Websites</b> — 4 live demos you can test inside. Want one like this for your brand?',
+      logo:'You filtered <b style="color:#fff">Logos</b> — 4 marks (Zen, Solar, Aurora, Echo). Need one for your brand?',
+      graphic:'You filtered <b style="color:#fff">Graphics</b> — Brewburry, Business Card, Quantum, Fashion Banner. Need yours?',
+      art:'You filtered <b style="color:#fff">Artworks</b> — Magazine, Music, Sneaker, Movie Cover. Want custom art?'
+    };
+    const lbl=labelMap[f]||f;
+    const titleEl=document.getElementById('filterFillTitle');
+    const descEl=document.getElementById('filterFillDesc');
+    if(titleEl) titleEl.textContent=`Love the ${lbl}?`;
+    if(descEl) descEl.innerHTML=descMap[f]||`You filtered <b style="color:#fff">${lbl}</b> — let's create yours.`;
+  } else {
+    if(fill) fill.style.display='none';
+    if(ctaCard) ctaCard.style.display='flex';
+  }
+}
+filterBtns.forEach(btn=>btn.addEventListener('click',()=> applyFilter(btn.dataset.filter)));
+// Services click -> scroll to work with relevant filter
+document.querySelectorAll('.svc[data-filter]').forEach(svc=>{
+  svc.addEventListener('click',()=>{
+    const f=svc.dataset.filter;
+    document.getElementById('work').scrollIntoView({behavior:'smooth'});
+    setTimeout(()=> applyFilter(f), 420);
+  });
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08, rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// tilt for services + hero + work cards — 3D responsive, preserves base transforms
+document.querySelectorAll('.svc').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect(); const x=(e.clientX-r.left)/r.width-.5; const y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`perspective(900px) rotateX(${-y*6}deg) rotateY(${x*8}deg) translateY(-4px)`;
+  });
+  card.addEventListener('mouseleave',()=> card.style.transform='');
+});
+// 3D tilt for hero browsers — keep base translate/rotate
+document.querySelectorAll('.hero-visual .browser').forEach(el=>{
+  const base = getComputedStyle(el).transform;
+  el.addEventListener('mousemove', e=>{
+    const r=el.getBoundingClientRect(); const x=(e.clientX-r.left)/r.width-.5; const y=(e.clientY-r.top)/r.height-.5;
+    const rx = -y*6, ry = x*8;
+    // preserve base translate for vertical
+    if(el.classList.contains('h-fashion')){
+      el.style.transform = `translateY(-50%) rotate(-1.3deg) perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px) scale(1.02)`;
+    } else if(el.classList.contains('h-ceylon')){
+      el.style.transform = `rotate(1.1deg) perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px) scale(1.02)`;
+    } else {
+      el.style.transform = `rotate(0.9deg) perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px) scale(1.02)`;
+    }
+  });
+  el.addEventListener('mouseleave', ()=>{
+    if(el.classList.contains('h-fashion')) el.style.transform = 'translateY(-50%) rotate(-1.3deg)';
+    else if(el.classList.contains('h-ceylon')) el.style.transform = 'rotate(1.1deg)';
+    else el.style.transform = 'rotate(0.9deg)';
+  });
+});
+// 3D tilt for work cards — subtle, doesn't block clicks
+document.querySelectorAll('.work-grid .card').forEach(card=>{
+  card.addEventListener('mousemove', e=>{
+    const r=card.getBoundingClientRect(); const x=(e.clientX-r.left)/r.width-.5; const y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform = `perspective(900px) rotateX(${-y*5}deg) rotateY(${x*6}deg) translateY(-4px)`;
+  });
+  card.addEventListener('mouseleave', ()=> card.style.transform='');
+});
+// demos
+const demos={
+web1:{title:'PIXEL MARKET — Curated Objects',src:'web1.html'},
+web2:{title:'CEYLON ORIGIN — Organic Exports',src:'web2.html'},
+web3:{title:'NEXUS — Creative OS',src:'web3.html'},
+web4:{title:'NOVA PANEL — Comics Atelier',src:'web4.html'}
+};
+function openDemo(k){
+  const d=demos[k]; if(!d)return;
+  document.getElementById('demoTitle').textContent=d.title;
+  const f=document.getElementById('demoFrame'); const loader=document.getElementById('demoLoader');
+  if(loader){ loader.style.display='grid'; loader.style.opacity='1'; }
+  f.style.opacity='0'; f.src=d.src; f.style.width='100%';
+  document.getElementById('demoModal').classList.add('open'); document.body.style.overflow='hidden';
+  let done=false; const hide=()=>{ if(done) return; done=true; if(loader){loader.style.opacity='0'; setTimeout(()=>loader.style.display='none',350);} f.style.transition='opacity .45s'; f.style.opacity='1'; };
+  f.onload=hide; setTimeout(hide,1400);
+  document.querySelectorAll('#deviceSwitch button').forEach((b,i)=>b.classList.toggle('active',i===0));
+}
+// Ensure clicks work — explicit listeners (fallback for inline onclick)
+document.querySelectorAll('.work-grid .card[data-demo]').forEach(card=>{
+  card.addEventListener('click', (e)=>{
+    if(e.target.closest('button')) return;
+    openDemo(card.dataset.demo);
+  });
+});
+document.querySelectorAll('.work-grid .card[data-img]').forEach(card=>{
+  card.addEventListener('click', ()=> openImage(card));
+});
+document.querySelectorAll('.hero-visual .browser').forEach(b=>{
+  b.style.cursor='pointer';
+});
+function closeDemo(){ document.getElementById('demoModal').classList.remove('open'); document.body.style.overflow=''; const f=document.getElementById('demoFrame'); f.style.opacity='0'; setTimeout(()=>{ f.src='about:blank'; },300); }
+function setDevice(m,btn){ document.querySelectorAll('#deviceSwitch button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); const f=document.getElementById('demoFrame'); f.style.width=m==='mobile'?'390px':m==='tablet'?'760px':'100%'; }
+function openImage(el){
+  const s=el.dataset.img||el.querySelector('img').src; const t=el.dataset.title||el.querySelector('.card-title')?.textContent||'Artwork';
+  document.getElementById('modalImg').src=s; document.getElementById('modalImg').classList.remove('zoomed');
+  document.getElementById('imgTitle').textContent=t; document.getElementById('imgCapTitle').textContent=t;
+  document.getElementById('imageModal').classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeImage(){ document.getElementById('imageModal').classList.remove('open'); document.body.style.overflow=''; }
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeDemo();closeImage()}});
+function showToast(m){const t=document.getElementById('toast'); t.textContent=m; t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),2600)}
+function handleSubmit(e){
+  e.preventDefault();
+  const name=document.getElementById('c_name').value.trim();
+  const email=document.getElementById('c_email').value.trim();
+  const phone=document.getElementById('c_phone').value.trim();
+  const msg=document.getElementById('c_msg').value.trim();
+  const to='jdgraphics2k26@outlook.com';
+  const subject=encodeURIComponent('New project inquiry from '+name);
+  const body=encodeURIComponent('Hello JD Graphics,\n\nName: '+name+'\nEmail: '+email+'\nPhone: '+(phone||'-')+'\n\nProject:\n'+msg);
+  const gmailUrl='https://mail.google.com/mail/?view=cm&fs=1&to='+to+'&su='+subject+'&body='+body;
+  const mailto='mailto:'+to+'?subject='+subject+'&body='+body;
+  window.open(gmailUrl,'_blank'); setTimeout(()=>{window.location.href=mailto},600);
+  showToast('Opening email to jdgraphics2k26@outlook.com ✨');
+  e.target.reset();
+}
+</script>
+<!-- JD GRAPHICS — Release Ready • Single-file deploy • No build • Optimized • No gaps • Right-side hire card • Live demos -->
+</body>
+</html>

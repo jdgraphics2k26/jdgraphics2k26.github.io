@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>if(window.self!==window.top)document.documentElement.classList.add("is-iframe");</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEYLON ORIGIN — Sri Lanka Organic Exports | Ready to Release</title>
+<meta name="description" content="Premium export-grade organic Ceylon tea, spices & condiments direct from 2,400+ farms. USDA • EU • JAS certified.">
+<meta name="theme-color" content="#0E2417">
+<meta property="og:title" content="CEYLON ORIGIN — Sri Lanka Organic Exports">
+<meta property="og:description" content="Export-grade Ceylon tea, spices & condiments. Fully traceable, lab-tested, bulk-ready.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230E2417'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-weight='800' font-size='18' fill='%23D4A574'>C</text></svg>">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://www.pelago.com">
+<link rel="preconnect" href="https://media.tacdn.com">
+<link rel="preconnect" href="https://www.greenholidaytravels.com">
+<link rel="preconnect" href="https://www.spicejungle.com">
+<link rel="preconnect" href="https://cpimg.tistatic.com">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://www.srilankabusiness.com">
+<link rel="preconnect" href="https://bmkltsly13vb.compat.objectstorage.ap-mumbai-1.oraclecloud.com">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+<script>var FALLBACK_IMG="https://images.unsplash.com/photo-1564890369478-c89ca64c94ea?q=80&w=800&auto=format&fit=crop"; window.FALLBACK_IMG=FALLBACK_IMG;</script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{display:['Cormorant Garamond','serif'],body:['Plus Jakarta Sans','sans-serif'],mono:['Space Mono','monospace'],fraunces:['Fraunces','serif']},colors:{forest:'#0E2417',moss:'#173123',cream:'#FBF8F3',parchment:'#F2EDE3',terracotta:'#C45A1E',amber:'#D4A574',sage:'#8FA98B',ink:'#0B1A13'}}}}
+</script>
+<style>
+*{scroll-behavior:auto} html,body{overflow-x:hidden} body{background:#FBF8F3;color:#0E2417}
+::selection{background:#C45A1E;color:#fff} ::-webkit-scrollbar{width:6px;height:6px} ::-webkit-scrollbar-thumb{background:#0E2417;border-radius:999px}
+html.lenis,html.lenis body{height:auto}
+/* PERF FIX: light bg, no heavy blur */
+#bg-wrap{position:fixed;inset:0;z-index:-2;overflow:hidden;background:#FBF8F3;pointer-events:none}
+.bg-orb{position:absolute;border-radius:50%;filter:blur(62px);opacity:.28;mix-blend-mode:multiply;will-change:transform}
+.orb1{width:900px;height:900px;background:radial-gradient(circle at 30% 30%, #D4A574 0%, #C45A1E 36%, transparent 70%);left:-16%;top:-18%;animation:orbFloat1 18s ease-in-out infinite;opacity:.18}
+.orb2{width:760px;height:760px;background:radial-gradient(circle at 50% 50%, #8FA98B 0%, #1A3A2A 55%, transparent 75%);right:-12%;top:6%;animation:orbFloat2 22s ease-in-out infinite;opacity:.14}
+.orb3{width:680px;height:680px;background:radial-gradient(circle at 40% 40%, #F2C49B 0%, #C45A1E 45%, transparent 72%);left:34%;bottom:-18%;animation:orbFloat3 20s ease-in-out infinite;opacity:.12}
+@keyframes orbFloat1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,26px) scale(1.06)}}
+@keyframes orbFloat2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-28px,34px) scale(1.05)}}
+@keyframes orbFloat3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(18px,-28px) scale(1.07)}}
+#bgCanvas{position:absolute;inset:0;width:100%;height:100%;opacity:.45}
+.cursor-dot{width:6px;height:6px;background:#C45A1E;border-radius:50%;position:fixed;pointer-events:none;z-index:9999;mix-blend-mode:difference}
+.cursor-ring{width:34px;height:34px;border:1px solid rgba(196,90,30,.35);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;transition:width .2s,height .2s,background .2s,border-color .2s}
+.glass-nav{backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2)}
+.shimmer{position:relative;overflow:hidden} .shimmer:after{content:'';position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:shimmer 2.4s infinite}
+@keyframes shimmer{100%{transform:translateX(100%)}}
+.marquee{overflow:hidden;white-space:nowrap} .marquee-track{display:inline-flex;animation:marquee 34s linear infinite;will-change:transform}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.reveal{opacity:0;transform:translateY(22px)}
+.range{-webkit-appearance:none;height:4px;background:#E8E0D3;border-radius:999px} .range::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;background:#C45A1E;border:3px solid #fff;border-radius:50%;box-shadow:0 2px 10px rgba(0,0,0,.15);cursor:pointer}
+.magnetic{transition:transform .22s cubic-bezier(.16,1,.3,1)}
+.progress{transform-origin:left}
+.grain:after{content:'';position:absolute;inset:0;opacity:.035;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.testi-track{scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch} .testi-card{scroll-snap-align:center}
+/* PERF: GPU for cards */
+.product-card{transform:translateZ(0); will-change:transform; transition:transform .22s ease, box-shadow .22s ease}
+.product-card:hover{transform:translateY(-3px) translateZ(0); box-shadow:0 12px 32px rgba(14,36,23,.11)}
+.product-card img{transform:translateZ(0)}
+/* FINAL POLISH — fully responsive, release ready */
+html{scroll-padding-top:72px}
+*{ -webkit-tap-highlight-color: transparent }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{outline:2px solid #C45A1E; outline-offset:2px}
+@media (max-width: 640px){
+  #heroCTA, #origin .reveal a{width:100%; justify-content:center}
+  .marquee-track{animation-duration:22s}
+}
+@media (max-width: 380px){
+  .font-display{letter-spacing:-0.02em}
+  h1{font-size:38px !important}
+}
+@media (prefers-reduced-motion: reduce){
+  .bg-orb, .marquee-track, .shimmer:after{animation:none !important}
+  .reveal{opacity:1; transform:none}
+}
+img{max-width:100%; height:auto}
+/* NAV HIGHLIGHT — scroll spy */
+.nav-link{position:relative; transition:all .2s ease}
+.nav-link.active{background:#0E2417 !important; color:#FBF8F3 !important; box-shadow:0 2px 10px rgba(14,36,23,.15)}
+.nav-link.active.contact-link{background:#C45A1E !important; color:#fff !important}
+.mobile-link.active{background:#0E2417; color:#FBF8F3}
+.mobile-link.active.contact-link{background:#C45A1E; color:#fff}
+ .jd-credit{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.82);text-transform:uppercase}
+ .jd-credit img{width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #D4A574;box-shadow:0 0 0 3px rgba(212,165,116,.18),0 2px 10px rgba(0,0,0,.35);flex-shrink:0;transform:translateY(-1px)}
+ .jd-credit b{color:#fff;letter-spacing:.02em;text-transform:none;font-size:12px}
+</style>
+<style>html.is-iframe #preloader{opacity:0 !important; pointer-events:none !important; display:none !important}</style>
+</head>
+<body class="font-body antialiased">
+<div id="bg-wrap"><canvas id="bgCanvas"></canvas><div class="bg-orb orb1"></div><div class="bg-orb orb2"></div><div class="bg-orb orb3"></div><div class="absolute inset-0 opacity-[0.035]" style="background-image:radial-gradient(circle at 1px 1px, #0E2417 1px, transparent 0); background-size:22px 22px"></div></div>
+<div id="progress" class="progress fixed top-0 left-0 h-[2px] bg-terracotta z-[100]" style="width:0%"></div>
+<div id="cursorDot" class="cursor-dot hidden lg:block"></div><div id="cursorRing" class="cursor-ring hidden lg:block"></div>
+
+<div id="preloader" class="fixed inset-0 z-[200] bg-forest text-cream flex flex-col items-center justify-center">
+  <div class="absolute inset-0 opacity-[.06]" style="background-image:radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size:18px 18px"></div>
+  <div class="relative text-center px-6">
+    <div class="inline-flex items-center gap-4 font-display text-[13px] tracking-[0.32em] font-light"><span class="w-10 h-[1px] bg-amber/70"></span> CEYLON ORIGIN <span class="w-10 h-[1px] bg-amber/70"></span></div>
+    <h2 class="font-display text-[46px] lg:text-[56px] font-light leading-none mt-4 tracking-[-0.02em]">Crafting <span class="italic text-amber">Export</span> Excellence</h2>
+    <p class="font-mono text-[10px] tracking-[0.28em] text-white/55 mt-3 uppercase">Estd. 1984 — Organic Since Day One — Sri Lanka</p>
+    <div class="mt-10 w-[min(420px,88vw)] h-[2px] bg-white/10 mx-auto overflow-hidden rounded-full"><div id="loaderBar" class="h-full bg-gradient-to-r from-amber to-terracotta w-0 rounded-full"></div></div>
+    <div class="flex justify-between w-[min(420px,88vw)] mx-auto mt-2 font-mono text-[10px] tracking-widest text-white/50"><span id="loaderPct">0%</span><span id="loaderStatus">LOADING HARVEST DATA…</span></div>
+  </div>
+  <p class="absolute bottom-6 font-mono text-[10px] tracking-[0.2em] text-white/30">DOUBLE-CLICK TO SKIP • 60FPS OPTIMIZED</p>
+</div>
+
+<div id="drawerOverlay" class="fixed inset-0 bg-ink/60 backdrop-blur-[2px] z-50 hidden opacity-0 transition-opacity"></div>
+<div id="drawer" class="fixed top-0 right-0 h-full w-[94%] max-w-[420px] bg-cream z-50 translate-x-full transition-transform duration-500 flex flex-col shadow-[0_20px_60px_rgba(0,0,0,.25)]">
+  <div class="p-6 border-b border-forest/10 flex items-center justify-between sticky top-0 bg-cream">
+    <div><h3 class="font-display text-2xl font-semibold">Inquiry Basket</h3><p class="font-mono text-[10px] tracking-widest text-forest/50 uppercase"><span id="cartCount">0</span> lines • FOB Colombo</p></div>
+    <button id="closeDrawer" class="w-9 h-9 rounded-full border border-forest/10 flex items-center justify-center hover:bg-forest hover:text-white transition"><i class="ri-close-line"></i></button>
+  </div>
+  <div id="cartItems" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
+  <div class="p-6 bg-white border-t border-forest/10 space-y-4">
+    <div class="space-y-2 font-mono text-xs"><div class="flex justify-between text-forest/60"><span>Subtotal (Est.)</span><span id="cartSubtotal" class="text-forest font-bold">$0.00</span></div><div class="flex justify-between text-forest/60"><span>Docs & Phyto</span><span class="text-emerald-700 font-semibold">Included</span></div><div class="flex justify-between text-sm font-bold pt-2 border-t border-forest/10"><span>Estimated FOB</span><span id="cartTotal" class="text-terracotta text-base">$0.00</span></div><p class="text-[10px] leading-relaxed text-forest/50">Valid 7 days • 30% TT advance</p></div>
+    <button id="requestQuoteBtn" class="w-full py-3.5 bg-terracotta text-white rounded-full font-bold text-sm flex items-center justify-center gap-2 hover:bg-[#a94c18] transition shadow-[0_8px_20px_rgba(196,90,30,.3)]">Request Proforma Invoice <i class="ri-arrow-right-line"></i></button>
+    <button id="clearCartBtn" class="w-full py-2 text-xs font-mono tracking-widest text-forest/50 hover:text-forest">Clear basket</button>
+  </div>
+</div>
+
+<nav id="navbar" class="fixed top-0 w-full z-40 transition-all duration-300 bg-transparent">
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8">
+    <div class="flex items-center justify-between h-[68px]">
+      <a href="#" class="flex items-center gap-3 group"><div class="w-9 h-9 bg-forest rounded-xl flex items-center justify-center text-cream font-fraunces font-extrabold text-[18px]">C</div><div><p class="font-display font-bold leading-none tracking-wide text-[15px]">CEYLON ORIGIN</p><p class="font-mono text-[9px] tracking-[0.2em] text-forest/60 -mt-0.5">ORGANIC EXPORTS • SRI LANKA</p></div></a>
+      <div class="hidden lg:flex items-center gap-1 p-1 rounded-full bg-white/80 border border-forest/5 shadow-sm">
+        <a href="#origin" data-nav="origin" class="nav-link px-4 py-2 rounded-full font-mono text-[11px] tracking-widest hover:bg-forest hover:text-white transition">ORIGIN</a>
+        <a href="#products" data-nav="products" class="nav-link px-4 py-2 rounded-full font-mono text-[11px] tracking-widest hover:bg-forest hover:text-white transition">PRODUCTS</a>
+        <a href="#process" data-nav="process" class="nav-link px-4 py-2 rounded-full font-mono text-[11px] tracking-widest hover:bg-forest hover:text-white transition">PROCESS</a>
+        <a href="#certs" data-nav="certs" class="nav-link px-4 py-2 rounded-full font-mono text-[11px] tracking-widest hover:bg-forest hover:text-white transition">CERTS</a>
+        <a href="#contact" data-nav="contact" class="nav-link contact-link px-4 py-2 rounded-full bg-forest text-cream font-mono text-[11px] tracking-widest">CONTACT</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="openDrawerBtn" class="relative pl-3 pr-1 py-1 rounded-full bg-forest text-cream flex items-center gap-3 hover:bg-moss transition shadow"><span class="hidden sm:inline-flex items-center gap-2 font-mono text-[11px] tracking-widest"><i class="ri-shopping-bag-line"></i> INQUIRY</span><span class="sm:hidden w-8 h-8 rounded-full bg-white/10 flex items-center justify-center"><i class="ri-shopping-bag-line"></i></span><span id="navCartCount" class="w-7 h-7 rounded-full bg-terracotta text-white text-xs font-bold flex items-center justify-center">0</span></button>
+        <button id="mobileMenuBtn" class="lg:hidden w-10 h-10 rounded-full bg-white border border-forest/10 flex items-center justify-center shadow-sm"><i class="ri-menu-line"></i></button>
+      </div>
+    </div>
+  </div>
+  <div id="mobileMenu" class="lg:hidden hidden border-t border-forest/10 bg-cream/95"><div class="px-4 py-4 grid gap-2 font-mono text-xs tracking-widest"><a href="#origin" data-nav="origin" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white">ORIGIN</a><a href="#products" data-nav="products" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white">PRODUCTS</a><a href="#process" data-nav="process" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white">PROCESS</a><a href="#certs" data-nav="certs" class="mobile-link py-2.5 px-3 rounded-xl hover:bg-white">CERTIFICATIONS</a><a href="#contact" data-nav="contact" class="mobile-link contact-link py-2.5 px-3 rounded-xl bg-forest text-cream">CONTACT — GET PI</a></div></div>
+</nav>
+
+<section class="relative min-h-[100vh] pt-[68px] overflow-hidden">
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-8 lg:gap-6 items-start pt-8 lg:pt-10">
+      <div class="lg:col-span-7 relative">
+        <div class="inline-flex items-center gap-2 pl-2 pr-3 py-1.5 rounded-full bg-white border border-forest/10 shadow-sm">
+          <span class="px-2.5 py-1 rounded-full bg-emerald-600 text-white font-mono text-[9px] tracking-widest flex items-center gap-1"><span class="w-1.5 h-1.5 bg-white rounded-full animate-pulse"></span> HARVEST 2025/26</span>
+          <span class="font-mono text-[10px] tracking-[0.16em]">NOW ACCEPTING PRE-ORDERS</span>
+          <span class="hidden sm:inline-flex ml-1 px-2 py-0.5 bg-amber/15 rounded-full font-mono text-[9px] border border-amber/20">JAS • EU • USDA</span>
+        </div>
+        <h1 class="font-display font-semibold leading-[0.84] tracking-[-0.035em] mt-6 text-[44px] sm:text-[58px] lg:text-[76px]">
+          <span class="block overflow-hidden"><span class="hero-line block">SRI LANKA'S</span></span><span class="block overflow-hidden"><span class="hero-line block text-terracotta italic font-normal">Finest Organic</span></span><span class="block overflow-hidden"><span class="hero-line block">EXPORTS,</span></span><span class="block overflow-hidden"><span class="hero-line block font-light text-[0.82em]">Direct From Origin.</span></span>
+        </h1>
+        <p class="reveal mt-6 text-[15.5px] lg:text-[17px] leading-relaxed text-forest/70 max-w-[560px]">Partnering <b class="text-forest">2,400+ certified organic smallholders</b> to deliver export-grade Ceylon tea, spices & condiments — <span class="underline decoration-amber decoration-2 underline-offset-4">fully traceable, lab-tested, bulk-ready.</span></p>
+        <div class="reveal mt-7 flex flex-wrap gap-3">
+          <a href="#products" id="heroCTA" class="magnetic px-7 py-3.5 bg-forest text-cream rounded-full font-bold text-sm inline-flex items-center gap-2 hover:bg-moss transition shadow-[0_10px_24px_rgba(14,36,23,.18)]">Explore Catalogue <i class="ri-arrow-right-up-line"></i></a>
+          <a href="#origin" class="px-7 py-3.5 bg-white border border-forest/10 rounded-full font-bold text-sm inline-flex items-center gap-2 hover:bg-parchment transition shadow-sm"><i class="ri-leaf-line text-terracotta"></i> Our Origin Story</a>
+        </div>
+        <div class="reveal mt-8 grid grid-cols-3 gap-3 max-w-[560px]">
+          <div class="bg-white rounded-2xl p-4 border border-forest/5 shadow-sm"><p class="font-fraunces text-[26px] font-extrabold leading-none"><span class="counter" data-target="38">0</span><span class="text-terracotta">+</span></p><p class="font-mono text-[10px] tracking-widest text-forest/50 mt-1">COUNTRIES SERVED</p><div class="mt-2 h-1 bg-parchment rounded-full overflow-hidden"><div class="h-full bg-terracotta w-[78%]"></div></div></div>
+          <div class="bg-white rounded-2xl p-4 border border-forest/5 shadow-sm"><p class="font-fraunces text-[26px] font-extrabold leading-none"><span class="counter" data-target="2400">0</span><span class="text-terracotta">+</span></p><p class="font-mono text-[10px] tracking-widest text-forest/50 mt-1">ORGANIC FARMS</p><div class="mt-2 h-1 bg-parchment rounded-full overflow-hidden"><div class="h-full bg-emerald-600 w-[92%]"></div></div></div>
+          <div class="bg-forest text-cream rounded-2xl p-4 shadow-lg relative overflow-hidden grain"><p class="font-fraunces text-[22px] font-extrabold leading-none">4.9/5 ★★★★★</p><p class="font-mono text-[10px] tracking-widest text-white/60 mt-1">BUYER RATING • 342 REVIEWS</p></div>
+        </div>
+        <div class="reveal mt-6 flex flex-wrap items-center gap-2 font-mono text-[10px] tracking-widest text-forest/60">
+          <span class="px-2.5 py-1 rounded-full bg-white border border-forest/10">MOQ 100KG</span><span class="px-2.5 py-1 rounded-full bg-white border border-forest/10">FOB COLOMBO</span><span class="px-2.5 py-1 rounded-full bg-white border border-forest/10">PRIVATE LABEL</span><span class="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-100 text-emerald-700">● IN STOCK NOW</span>
+        </div>
+      </div>
+      <div class="lg:col-span-5 relative">
+        <div class="reveal relative rounded-[28px] overflow-hidden bg-moss aspect-[4/4.8] lg:aspect-[4/5] shadow-[0_20px_60px_rgba(14,36,23,.22)]">
+          <img id="heroImg" src="https://www.pelago.com/img/products/IN-India/darjeeling-tea-garden-tour/9e490847-70b7-445f-9456-05ec7efd2746_darjeeling-tea-garden-tour.jpg" alt="Uva Highlands — Darjeeling Tea Garden Tour" class="absolute inset-0 w-full h-full object-cover" style="transform:translateZ(0)" onerror="this.onerror=null;this.src=FALLBACK_IMG" fetchpriority="high" decoding="async">
+          <div class="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/10 to-transparent"></div>
+          <div class="absolute top-4 left-4 bg-white/95 rounded-2xl px-3 py-2.5 flex items-center gap-3 shadow-lg">
+            <img src="https://www.pelago.com/img/products/IN-India/darjeeling-tea-garden-tour/9e490847-70b7-445f-9456-05ec7efd2746_darjeeling-tea-garden-tour.jpg" class="w-10 h-10 rounded-xl object-cover" loading="eager"><div><p class="font-mono text-[9px] tracking-widest text-forest/50">LOT # CEY-2026-042</p><p class="font-bold text-sm leading-none">Uva Highlands OP1</p><p class="text-xs text-emerald-700 flex items-center gap-1 font-semibold"><i class="ri-checkbox-circle-fill"></i> Lab Passed • 98.4</p></div>
+          </div>
+          <div class="absolute bottom-4 left-4 right-4 bg-ink/80 text-cream rounded-2xl p-4 flex items-center justify-between border border-white/10">
+            <div><p class="font-mono text-[10px] tracking-[0.2em] text-amber">NEXT SHIPMENT</p><p class="font-display text-lg leading-none mt-1">Colombo → Rotterdam</p><p class="font-mono text-xs text-white/70">20ft FCL • ETD 12 Sep 2026</p></div>
+            <div class="text-right"><p class="font-mono text-[10px] text-white/60">CAPACITY</p><p class="font-bold text-amber">18.5 MT</p><div class="w-20 h-1.5 bg-white/15 rounded-full mt-1 overflow-hidden"><div class="h-full bg-amber w-[72%] shimmer"></div></div></div>
+          </div>
+        </div>
+        <div class="hidden lg:flex absolute -left-10 top-1/2 -translate-y-1/2 -rotate-90 origin-center bg-white border border-forest/10 rounded-full px-4 py-2 items-center gap-2 shadow-sm"><span class="w-2 h-2 bg-terracotta rounded-full animate-pulse"></span><span class="font-mono text-[10px] tracking-[0.2em]">SINGLE ORIGIN • TRACEABLE • ORGANIC</span></div>
+      </div>
+    </div>
+    <div class="mt-8 lg:mt-10 border-y border-forest/10 bg-white -mx-4 lg:-mx-8"><div class="marquee py-3"><div class="marquee-track gap-10 items-center font-mono text-[11px] tracking-[0.2em] text-forest/70"><span class="flex items-center gap-2"><i class="ri-leaf-line text-terracotta"></i> USDA ORGANIC</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span class="flex items-center gap-2"><i class="ri-award-line text-terracotta"></i> EU 834/2007</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>JAS CERTIFIED</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>FAIRTRADE</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>ISO 22000 & HACCP</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>BRCGS</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>MOQ 100KG • FOB COLOMBO • PRIVATE LABEL</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span class="flex items-center gap-2"><i class="ri-leaf-line text-terracotta"></i> USDA ORGANIC</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span class="flex items-center gap-2"><i class="ri-award-line text-terracotta"></i> EU 834/2007</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>JAS CERTIFIED</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>FAIRTRADE</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>ISO 22000 & HACCP</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>BRCGS</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>MOQ 100KG • FOB COLOMBO • PRIVATE LABEL</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span></div></div></div>
+  </div>
+</section>
+
+<section id="origin" class="py-16 lg:py-24">
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5 reveal"><p class="font-mono text-[11px] tracking-[0.2em] text-terracotta flex items-center gap-2"><span class="w-6 h-[1px] bg-terracotta"></span> OUR ORIGIN STORY</p><h2 class="font-display text-[38px] lg:text-[48px] font-semibold leading-[0.9] tracking-[-0.02em] mt-3">Four decades<br><span class="italic font-normal text-forest/55">rooted in the</span><br>hill country.</h2><p class="mt-6 text-[15px] leading-relaxed text-forest/70">One 2-acre plot in Ella (1984) → collective of organic farms across Uva, Kandy & Galle. We pay <b class="text-forest">22% above Fairtrade</b> and reinvest 5% into regenerative soil.</p><div class="mt-6 grid grid-cols-2 gap-3"><div class="rounded-2xl bg-white p-4 border border-forest/5 shadow-sm"><p class="font-fraunces text-xl font-extrabold">40 yrs</p><p class="font-mono text-[10px] tracking-widest text-forest/50">ORGANIC HERITAGE</p></div><div class="rounded-2xl bg-white p-4 border border-forest/5 shadow-sm"><p class="font-fraunces text-xl font-extrabold">Zero</p><p class="font-mono text-[10px] tracking-widest text-forest/50">SYNTHETIC PESTICIDES</p></div></div><div class="mt-6 flex items-center gap-3 p-3 rounded-2xl bg-white border border-forest/5"><div class="flex items-center gap-3 flex-1"><img src="https://bmkltsly13vb.compat.objectstorage.ap-mumbai-1.oraclecloud.com/cdn.ft.lk/assets/uploads/image_c82043139d.jpg" alt="S. Perera — Founder" class="w-10 h-10 rounded-full object-cover" style="object-position:50% 22%" loading="eager" onerror="this.onerror=null;this.src=FALLBACK_IMG"><div><p class="font-bold text-sm">S. Perera — Founder</p><p class="font-mono text-xs text-forest/60">3rd Generation Tea Maker</p></div></div><span class="font-display italic text-terracotta hidden sm:block">S. Perera</span></div></div>
+      <div class="lg:col-span-7">
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="reveal rounded-[20px] overflow-hidden aspect-[3/4] relative group"><img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/06/74/b6/5e.jpg" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700" loading="eager" onerror="this.onerror=null;this.src=FALLBACK_IMG"><div class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-ink/80 to-transparent text-white"><p class="font-mono text-[10px] tracking-widest">ELLA • 1,240M</p><p class="font-bold text-sm">Hand-plucked at dawn</p></div></div>
+          <div class="reveal rounded-[20px] overflow-hidden aspect-[3/4] relative group sm:mt-8"><img src="https://www.greenholidaytravels.com/wp-content/uploads/2025/10/cinnamon-quill-845.jpg" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700" loading="eager" onerror="this.onerror=null;this.src=FALLBACK_IMG"><div class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-ink/80 to-transparent text-white"><p class="font-mono text-[10px] tracking-widest">GALLE • COAST</p><p class="font-bold text-sm">Cinnamon quills</p></div></div>
+          <div class="reveal rounded-[20px] overflow-hidden aspect-[3/4] relative group"><img src="https://www.srilankabusiness.com/images/blog2020/12-herbs-and-spices/spices.jpg" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-700" loading="eager" onerror="this.onerror=null;this.src=FALLBACK_IMG"><div class="absolute bottom-0 inset-x-0 p-3 bg-gradient-to-t from-ink/80 to-transparent text-white"><p class="font-mono text-[10px] tracking-widest">KANDY • 500M</p><p class="font-bold text-sm">Condiments crafted</p></div></div>
+        </div>
+        <div class="reveal mt-6 bg-forest text-cream rounded-2xl p-6 flex flex-col sm:flex-row gap-6 items-center shadow-lg relative overflow-hidden grain"><div class="flex-1 relative"><p class="font-mono text-[11px] tracking-[0.18em] text-amber">REGENERATIVE IMPACT 2025</p><div class="grid grid-cols-3 gap-4 mt-3"><div><p class="font-fraunces text-2xl font-extrabold">12,400</p><p class="font-mono text-[10px] text-white/60">TREES PLANTED</p></div><div><p class="font-fraunces text-2xl font-extrabold">+18%</p><p class="font-mono text-[10px] text-white/60">SOIL ORGANIC</p></div><div><p class="font-fraunces text-2xl font-extrabold">100%</p><p class="font-mono text-[10px] text-white/60">SOLAR DRYING</p></div></div></div><a href="#certs" class="px-6 py-3 bg-white text-forest rounded-full font-bold text-sm whitespace-nowrap hover:bg-cream transition">View Certifications →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="py-16 lg:py-20 bg-white border-y border-forest/5 relative">
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal">
+      <div><p class="font-mono text-[11px] tracking-[0.2em] text-terracotta flex items-center gap-2"><span class="w-6 h-[1px] bg-terracotta"></span> EXPORT CATALOGUE • 2025/26</p><h2 class="font-display text-[36px] lg:text-[52px] font-semibold leading-none tracking-[-0.02em] mt-3">Curated for<br><span class="italic font-normal">global shelves.</span></h2></div>
+      <div class="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+        <div class="flex p-1 bg-parchment rounded-full border border-forest/10"><button data-filter="all" class="filter-btn active px-5 py-2 rounded-full font-mono text-xs tracking-widest bg-forest text-white shadow">ALL</button><button data-filter="tea" class="filter-btn px-5 py-2 rounded-full font-mono text-xs tracking-widest text-forest/60 hover:text-forest">TEA</button><button data-filter="spice" class="filter-btn px-5 py-2 rounded-full font-mono text-xs tracking-widest text-forest/60 hover:text-forest">SPICES</button><button data-filter="condiment" class="filter-btn px-5 py-2 rounded-full font-mono text-xs tracking-widest text-forest/60 hover:text-forest">CONDIMENTS</button></div>
+        <div class="relative"><i class="ri-search-line absolute left-3.5 top-1/2 -translate-y-1/2 text-forest/40"></i><input id="productSearch" placeholder="Search SKU, origin..." class="pl-10 pr-10 py-2.5 rounded-full border border-forest/10 bg-white text-sm w-[220px] focus:outline-none focus:border-terracotta focus:ring-4 focus:ring-terracotta/10 transition"><button id="clearSearch" class="hidden absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 bg-forest/10 rounded-full flex items-center justify-center hover:bg-forest hover:text-white transition"><i class="ri-close-line text-xs"></i></button></div>
+      </div>
+    </div>
+    <div class="flex items-center gap-2 mt-3 font-mono text-[11px] text-forest/50 reveal"><span id="productCount">9 products</span><span class="w-1 h-1 bg-forest/20 rounded-full"></span><span>Sorted by export readiness</span><button id="sortPriceBtn" class="ml-auto px-3 py-1 rounded-full bg-white border border-forest/10 hover:bg-forest hover:text-white transition">Sort: Featured <i class="ri-arrow-up-down-line ml-1"></i></button></div>
+    <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6 mt-6"></div>
+    <div class="reveal mt-10 bg-white rounded-[24px] border border-forest/10 p-6 lg:p-8 grid lg:grid-cols-12 gap-8 shadow-[0_12px_40px_rgba(14,36,23,.06)]">
+      <div class="lg:col-span-5"><p class="font-mono text-[11px] tracking-[0.2em] text-terracotta">INSTANT FOB ESTIMATOR</p><h3 class="font-display text-2xl font-semibold mt-2">Build your shipment. See FOB Colombo in real-time.</h3><p class="text-sm text-forest/60 mt-2">MOQ 100kg / SKU • Includes phyto, COO & lab reports.</p><div class="mt-6 space-y-4"><div><label class="font-mono text-[11px] tracking-widest">SELECT PRODUCT</label><select id="calcProduct" class="mt-1 w-full px-4 py-3 rounded-xl border border-forest/10 bg-cream text-sm focus:outline-none focus:border-terracotta"><option value="0">— Choose product —</option></select></div><div><div class="flex justify-between"><label class="font-mono text-[11px] tracking-widest">QUANTITY (KG)</label><span id="calcQtyVal" class="font-mono text-xs font-bold text-terracotta">250 kg</span></div><input id="calcQty" type="range" min="100" max="2000" step="50" value="250" class="range w-full mt-2"><div class="flex justify-between font-mono text-[10px] text-forest/40"><span>100 kg (MOQ)</span><span>2000 kg</span></div></div><div class="grid grid-cols-2 gap-3"><div><label class="font-mono text-[11px] tracking-widest">PACKAGING</label><select id="calcPack" class="mt-1 w-full px-3 py-3 rounded-xl border border-forest/10 bg-cream text-sm"><option value="0">Bulk 25kg Kraft</option><option value="0.25">Retail 100g (+$0.25/kg)</option><option value="0.60">Private Label 50g (+$0.60/kg)</option></select></div><div><label class="font-mono text-[11px] tracking-widest">INCOTERM</label><select id="calcIncoterm" class="mt-1 w-full px-3 py-3 rounded-xl border border-forest/10 bg-cream text-sm"><option>FOB Colombo</option><option>CIF Rotterdam</option><option>CIF New York</option></select></div></div></div></div>
+      <div class="lg:col-span-7 bg-forest text-cream rounded-2xl p-6 lg:p-8 relative overflow-hidden grain shadow-lg"><div class="absolute -top-16 -right-16 w-64 h-64 bg-amber/15 blur-[50px] rounded-full pointer-events-none"></div><div class="relative"><div class="flex items-start justify-between"><div><p class="font-mono text-[10px] tracking-[0.2em] text-amber">PROFORMA PREVIEW</p><p id="calcName" class="font-display text-2xl mt-1">Select a product</p><p id="calcMeta" class="font-mono text-xs text-white/60">—</p></div><div class="w-14 h-14 rounded-xl bg-white/10 flex items-center justify-center border border-white/10"><i class="ri-file-list-3-line text-xl text-amber"></i></div></div><div class="mt-6 space-y-3 font-mono text-sm"><div class="flex justify-between py-2 border-b border-white/10"><span class="text-white/60">Unit Price (FOB)</span><span id="calcUnit" class="font-bold">$0.00 / kg</span></div><div class="flex justify-between py-2 border-b border-white/10"><span class="text-white/60">Quantity</span><span id="calcQtyDisplay">—</span></div><div class="flex justify-between py-2 border-b border-white/10"><span class="text-white/60">Packaging delta</span><span id="calcPackDelta">$0.00</span></div><div class="flex justify-between py-3 text-lg"><span class="font-bold">Estimated Total</span><span id="calcTotal" class="font-extrabold text-amber text-xl">$0.00</span></div></div><button onclick="addCalcToCart()" class="w-full mt-4 py-3.5 bg-terracotta rounded-full font-bold text-sm flex items-center justify-center gap-2 hover:bg-[#a94c18] transition shadow"><i class="ri-shopping-bag-line"></i> Add to Inquiry Basket</button><p class="text-center font-mono text-[10px] tracking-widest text-white/40 mt-3">Lead time 14–21 days • <button onclick="copyQuote()" class="underline hover:text-amber">Copy quote</button></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="py-16 lg:py-24 bg-forest text-cream relative overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.06]" style="background-image:radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size:24px 24px"></div><div class="absolute -top-24 -right-24 w-[500px] h-[500px] bg-terracotta/20 blur-[90px] rounded-full pointer-events-none"></div>
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8 relative">
+    <div class="flex flex-col lg:flex-row justify-between gap-6 reveal"><div><p class="font-mono text-[11px] tracking-[0.2em] text-amber flex items-center gap-2"><span class="w-6 h-[1px] bg-amber"></span> FROM SOIL TO SHIPMENT</p><h2 class="font-display text-[36px] lg:text-[52px] font-semibold leading-none mt-3">Obsessively<br><span class="italic font-normal text-white/60">controlled.</span></h2></div><p class="max-w-[420px] text-white/70 leading-relaxed">Every lot is cupped / lab-tested, vacuum-sealed and tracked via QR — from farm block to bill of lading.</p></div>
+    <div class="mt-10 grid lg:grid-cols-5 gap-4 relative"><div class="hidden lg:block absolute top-[56px] left-[6%] right-[6%] h-[1px] bg-white/15"></div><div id="processLine" class="hidden lg:block absolute top-[56px] left-[6%] h-[1px] bg-amber transition-all duration-1000" style="width:0%"></div>
+      <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition"><div class="w-10 h-10 rounded-full bg-amber text-forest flex items-center justify-center font-bold text-sm">01</div><h4 class="font-display font-semibold mt-4">Regenerative Farm</h4><p class="text-sm text-white/60 mt-1 leading-relaxed">Biochar compost, shade trees, no synthetics.</p><p class="font-mono text-[10px] tracking-widest text-amber mt-3">2,400 FARMS • UVA / KANDY</p></div>
+      <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition"><div class="w-10 h-10 rounded-full bg-white text-forest flex items-center justify-center font-bold text-sm">02</div><h4 class="font-display font-semibold mt-4">Dawn Harvest</h4><p class="text-sm text-white/60 mt-1 leading-relaxed">Hand-plucked before 10am, field heat removed in 2h.</p><p class="font-mono text-[10px] tracking-widest text-white/50 mt-3">TRACEABLE LOT CODES</p></div>
+      <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition"><div class="w-10 h-10 rounded-full bg-white text-forest flex items-center justify-center font-bold text-sm">03</div><h4 class="font-display font-semibold mt-4">Solar Processing</h4><p class="text-sm text-white/60 mt-1 leading-relaxed">Withering, rolling & low-temp solar drying.</p><p class="font-mono text-[10px] tracking-widest text-white/50 mt-3">ISO 22000 • HACCP</p></div>
+      <div class="reveal bg-white/5 backdrop-blur border border-white/10 rounded-2xl p-5 hover:bg-white/10 transition"><div class="w-10 h-10 rounded-full bg-white text-forest flex items-center justify-center font-bold text-sm">04</div><h4 class="font-display font-semibold mt-4">Lab & Certify</h4><p class="text-sm text-white/60 mt-1 leading-relaxed">350+ pesticide panel, moisture & cupping.</p><p class="font-mono text-[10px] tracking-widest text-white/50 mt-3">SGS • USDA • EU • JAS</p></div>
+      <div class="reveal bg-amber text-forest rounded-2xl p-5 shadow-lg"><div class="w-10 h-10 rounded-full bg-forest text-cream flex items-center justify-center font-bold text-sm">05</div><h4 class="font-display font-semibold mt-4">Export Ready</h4><p class="text-sm text-forest/70 mt-1 leading-relaxed">Nitrogen-flushed, 25kg kraft or retail. FOB/CIF.</p><p class="font-mono text-[10px] tracking-widest text-forest/60 mt-3">FCL / LCL • 14-21 DAYS</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="certs" class="py-14 bg-white border-y border-forest/5">
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8">
+    <div class="flex flex-wrap items-center justify-between gap-4 reveal"><p class="font-mono text-[11px] tracking-[0.2em] text-forest/60">CERTIFIED FOR THE WORLD'S STRICTEST MARKETS</p><a href="#contact" class="font-mono text-xs tracking-widest underline decoration-terracotta decoration-2 underline-offset-4 hover:text-terracotta">REQUEST CERTIFICATE PACK →</a></div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mt-6">
+      <div class="reveal group bg-cream rounded-2xl p-5 border border-forest/5 text-center hover:bg-forest hover:text-cream transition shadow-sm cursor-pointer" onclick="toast('USDA NOP — included in PI pack')"><div class="w-10 h-10 mx-auto rounded-full bg-white group-hover:bg-white/10 flex items-center justify-center"><i class="ri-leaf-line text-terracotta group-hover:text-amber"></i></div><p class="font-display font-semibold mt-3 text-sm">USDA Organic</p><p class="font-mono text-[10px] tracking-widest opacity-60">NOP • USA</p></div>
+      <div class="reveal group bg-cream rounded-2xl p-5 border border-forest/5 text-center hover:bg-forest hover:text-cream transition shadow-sm cursor-pointer" onclick="toast('EU 834/2007 — audit docs available')"><div class="w-10 h-10 mx-auto rounded-full bg-white group-hover:bg-white/10 flex items-center justify-center"><i class="ri-global-line text-terracotta group-hover:text-amber"></i></div><p class="font-display font-semibold mt-3 text-sm">EU Organic</p><p class="font-mono text-[10px] tracking-widest opacity-60">834/2007</p></div>
+      <div class="reveal group bg-cream rounded-2xl p-5 border border-forest/5 text-center hover:bg-forest hover:text-cream transition shadow-sm cursor-pointer" onclick="toast('JAS — Japan ready')"><div class="w-10 h-10 mx-auto rounded-full bg-white group-hover:bg-white/10 flex items-center justify-center"><i class="ri-flower-line text-terracotta group-hover:text-amber"></i></div><p class="font-display font-semibold mt-3 text-sm">JAS</p><p class="font-mono text-[10px] tracking-widest opacity-60">JAPAN</p></div>
+      <div class="reveal group bg-cream rounded-2xl p-5 border border-forest/5 text-center hover:bg-forest hover:text-cream transition shadow-sm cursor-pointer" onclick="toast('Fairtrade FLO-CERT +22%')"><div class="w-10 h-10 mx-auto rounded-full bg-white group-hover:bg-white/10 flex items-center justify-center"><i class="ri-hand-heart-line text-terracotta group-hover:text-amber"></i></div><p class="font-display font-semibold mt-3 text-sm">Fairtrade</p><p class="font-mono text-[10px] tracking-widest opacity-60">FLO-CERT</p></div>
+      <div class="reveal group bg-cream rounded-2xl p-5 border border-forest/5 text-center hover:bg-forest hover:text-cream transition shadow-sm cursor-pointer" onclick="toast('BRCGS / ISO 22000 audited')"><div class="w-10 h-10 mx-auto rounded-full bg-white group-hover:bg-white/10 flex items-center justify-center"><i class="ri-shield-check-line text-terracotta group-hover:text-amber"></i></div><p class="font-display font-semibold mt-3 text-sm">BRCGS / ISO</p><p class="font-mono text-[10px] tracking-widest opacity-60">22000 • HACCP</p></div>
+      <div class="reveal bg-terracotta text-white rounded-2xl p-5 text-center shadow cursor-pointer" onclick="toast('Scan QR — farm → shelf trace')"><div class="w-10 h-10 mx-auto rounded-full bg-white/15 flex items-center justify-center"><i class="ri-qr-code-line"></i></div><p class="font-display font-semibold mt-3 text-sm">Traceable QR</p><p class="font-mono text-[10px] tracking-widest opacity-80">FARM → SHELF</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 lg:py-20">
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5 reveal"><p class="font-mono text-[11px] tracking-[0.2em] text-terracotta flex items-center gap-2"><span class="w-6 h-[1px] bg-terracotta"></span> GLOBAL REACH</p><h2 class="font-display text-[36px] lg:text-[44px] font-semibold leading-none mt-3">From Nuwara Eliya<br><span class="italic font-normal text-forest/50">to 38 countries.</span></h2><p class="mt-4 text-sm leading-relaxed text-forest/70">Tap a market to see volumes, top SKUs & lead times. FCL & LCL ex-Colombo.</p><div id="marketList" class="mt-6 grid sm:grid-cols-2 gap-3"></div><div class="mt-6 bg-white rounded-2xl p-4 border border-forest/10 flex items-center gap-4 shadow-sm"><div class="w-10 h-10 rounded-full bg-emerald-50 flex items-center justify-center"><i class="ri-ship-line text-emerald-600"></i></div><div class="flex-1"><p class="font-bold text-sm">Next consolidation</p><p class="font-mono text-xs text-forest/60">EU mix-load • Cut-off 05 Sep • 3 slots left</p></div><a href="#contact" class="px-4 py-2 bg-forest text-cream rounded-full text-xs font-bold hover:bg-moss transition">Reserve</a></div></div>
+      <div class="lg:col-span-7 reveal"><div class="bg-white rounded-[24px] border border-forest/10 p-4 lg:p-6 shadow-[0_12px_40px_rgba(14,36,23,.06)]"><div class="relative aspect-[16/9] bg-cream rounded-2xl overflow-hidden border border-forest/5"><img src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" alt="world map" class="w-full h-full object-cover opacity-[0.08]" loading="lazy"><button data-market="usa" class="market-dot absolute w-3 h-3 bg-terracotta rounded-full shadow-lg animate-pulse" style="left:18%; top:38%"><span class="absolute -top-6 left-1/2 -translate-x-1/2 bg-forest text-white font-mono text-[9px] px-2 py-1 rounded whitespace-nowrap">USA • 42 MT/yr</span></button><button data-market="eu" class="market-dot absolute w-3 h-3 bg-terracotta rounded-full shadow" style="left:50%; top:34%"><span class="absolute -top-6 left-1/2 -translate-x-1/2 bg-forest text-white font-mono text-[9px] px-2 py-1 rounded whitespace-nowrap">EU • 68 MT/yr</span></button><button data-market="uk" class="market-dot absolute w-3 h-3 bg-forest rounded-full shadow" style="left:47%; top:30%"></button><button data-market="middleeast" class="market-dot absolute w-3 h-3 bg-amber rounded-full shadow" style="left:60%; top:44%"></button><button data-market="japan" class="market-dot absolute w-3 h-3 bg-terracotta rounded-full shadow" style="left:84%; top:38%"></button><button data-market="australia" class="market-dot absolute w-3 h-3 bg-forest rounded-full shadow" style="left:84%; top:78%"></button><div class="absolute" style="left:67.5%; top:52%"><div class="w-4 h-4 bg-forest rounded-full flex items-center justify-center animate-bounce"><div class="w-2 h-2 bg-amber rounded-full"></div></div><span class="absolute top-5 left-1/2 -translate-x-1/2 bg-forest text-cream font-mono text-[9px] px-2 py-1 rounded whitespace-nowrap">COLOMBO ORIGIN</span></div></div><div id="marketDetail" class="mt-4 bg-forest text-cream rounded-2xl p-5 flex gap-4 relative overflow-hidden grain"><img id="marketImg" src="https://images.unsplash.com/photo-1491555103944-7c647fd857e6?q=80&w=400&auto=format&fit=crop" class="w-20 h-20 rounded-xl object-cover shrink-0 block" loading="eager" onerror="this.onerror=null;this.src=FALLBACK_IMG"><div class="flex-1 relative"><p id="marketTitle" class="font-display text-xl">European Union — Our largest market</p><p id="marketDesc" class="text-sm text-white/70 mt-1">68 MT / year • Ceylon Cinnamon, OP1 Tea, Black Pepper. 21 days CIF Rotterdam.</p><div class="flex gap-2 mt-3 font-mono text-[10px]"><span class="px-2 py-1 bg-white/10 rounded-full">RETAIL READY</span><span class="px-2 py-1 bg-amber text-forest rounded-full font-bold">IN STOCK</span></div></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 bg-white border-y border-forest/5 overflow-hidden">
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8">
+    <div class="flex items-end justify-between gap-4 reveal"><h2 class="font-display text-3xl lg:text-[40px] font-semibold leading-none">Trusted by<br><span class="italic font-normal text-forest/50">buyers who care.</span></h2><div class="hidden sm:flex gap-2"><button id="testPrev" class="w-10 h-10 rounded-full border border-forest/10 flex items-center justify-center hover:bg-forest hover:text-white transition bg-white"><i class="ri-arrow-left-s-line"></i></button><button id="testNext" class="w-10 h-10 rounded-full border border-forest/10 flex items-center justify-center hover:bg-forest hover:text-white transition bg-white"><i class="ri-arrow-right-s-line"></i></button></div></div>
+    <div id="testiWrap" class="mt-8 overflow-x-auto testi-track" style="scrollbar-width:none"><div id="testiTrack" class="flex gap-5 w-max pr-4">
+      <div class="testi-card w-[340px] lg:w-[380px] shrink-0 bg-cream rounded-2xl p-6 border border-forest/5 shadow-sm"><div class="flex gap-1 text-amber"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="mt-4 leading-relaxed">“Traceability QR is a game-changer. Cup quality consistent across 14 shipments.”</p><div class="flex items-center gap-3 mt-6"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&auto=format&fit=crop" class="w-9 h-9 rounded-full object-cover" loading="lazy"><div><p class="font-bold text-sm">Anna Müller</p><p class="font-mono text-xs text-forest/60">BioMarkt • Hamburg</p></div><span class="ml-auto font-mono text-[10px] bg-white px-2 py-1 rounded-full border border-forest/5">EU • 8 MT/yr</span></div></div>
+      <div class="testi-card w-[340px] lg:w-[380px] shrink-0 bg-forest text-cream rounded-2xl p-6 shadow-lg relative overflow-hidden grain"><div class="flex gap-1 text-amber"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="mt-4 leading-relaxed text-white/90">“We switched from 3 suppliers to just Ceylon Origin. Private label in 3 weeks.”</p><div class="flex items-center gap-3 mt-6"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=100&auto=format&fit=crop" class="w-9 h-9 rounded-full object-cover" loading="lazy"><div><p class="font-bold text-sm">Kenji Tanaka</p><p class="font-mono text-xs text-white/60">Haru Foods • Tokyo</p></div><span class="ml-auto font-mono text-[10px] bg-white/10 px-2 py-1 rounded-full">JAS • 5 MT/yr</span></div></div>
+      <div class="testi-card w-[340px] lg:w-[380px] shrink-0 bg-cream rounded-2xl p-6 border border-forest/5 shadow-sm"><div class="flex gap-1 text-amber"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="mt-4 leading-relaxed">“Only cinnamon that passed 400-pesticide screen first time. 120 stores.”</p><div class="flex items-center gap-3 mt-6"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop" class="w-9 h-9 rounded-full object-cover" loading="lazy"><div><p class="font-bold text-sm">Fahad Al-Rashid</p><p class="font-mono text-xs text-forest/60">Souk Organics • Dubai</p></div><span class="ml-auto font-mono text-[10px] bg-white px-2 py-1 rounded-full border border-forest/5">GCC • 12 MT/yr</span></div></div>
+      <div class="testi-card w-[340px] lg:w-[380px] shrink-0 bg-white rounded-2xl p-6 border border-forest/5 shadow-sm"><div class="flex gap-1 text-amber"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><p class="mt-4 leading-relaxed">“MOQ flexibility and nitrogen-flushed bulk saved us 11% freight.”</p><div class="flex items-center gap-3 mt-6"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" class="w-9 h-9 rounded-full object-cover" loading="lazy"><div><p class="font-bold text-sm">Sarah Chen</p><p class="font-mono text-xs text-forest/60">Whole & Pure • Sydney</p></div><span class="ml-auto font-mono text-[10px] bg-parchment px-2 py-1 rounded-full">AU • 6 MT/yr</span></div></div>
+    </div></div>
+  </div>
+</section>
+
+<section id="contact" class="py-16 lg:py-24 bg-forest text-cream relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-[50%] h-[50%] bg-amber/10 blur-[80px] rounded-full pointer-events-none"></div>
+  <div class="max-w-[1280px] mx-auto px-4 lg:px-8 relative">
+    <div class="grid lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-5 reveal"><p class="font-mono text-[11px] tracking-[0.2em] text-amber">START YOUR IMPORT</p><h2 class="font-display text-[36px] lg:text-[48px] font-semibold leading-none mt-3">Let's put<br><span class="italic font-normal text-white/60">Ceylon on your shelf.</span></h2><p class="mt-4 text-white/70 leading-relaxed">Get a proforma within 4 hours. Share destination & volume.</p><div class="mt-8 space-y-4"><div class="flex gap-3 group cursor-pointer" onclick="copyText('No. 42, Galle Road, Colombo 03'), toast('Address copied')"><div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center border border-white/10 group-hover:bg-white group-hover:text-forest transition"><i class="ri-map-pin-line text-amber group-hover:text-forest"></i></div><div><p class="font-bold text-sm">Colombo Export House</p><p class="text-sm text-white/60">No. 42, Galle Road, Colombo 03</p></div></div><div class="flex gap-3 group cursor-pointer" onclick="copyText('+94771234567'), toast('Phone copied')"><div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center border border-white/10 group-hover:bg-white group-hover:text-forest transition"><i class="ri-whatsapp-line text-amber group-hover:text-forest"></i></div><div><p class="font-bold text-sm">WhatsApp / Phone</p><p class="text-sm text-white/60">+94 77 123 4567</p></div></div><div class="flex gap-3 group cursor-pointer" onclick="copyText('exports@ceylonorigin.lk'), toast('Email copied')"><div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center border border-white/10 group-hover:bg-white group-hover:text-forest transition"><i class="ri-mail-line text-amber group-hover:text-forest"></i></div><div><p class="font-bold text-sm">exports@ceylonorigin.lk</p><p class="text-sm text-white/60">Reply within 4 hours</p></div></div></div><div class="mt-8 flex gap-3"><a href="#" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-forest transition border border-white/10"><i class="ri-instagram-line"></i></a><a href="#" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-forest transition border border-white/10"><i class="ri-linkedin-line"></i></a><a href="#" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center hover:bg-white hover:text-forest transition border border-white/10"><i class="ri-youtube-line"></i></a></div></div>
+      <div class="lg:col-span-7 reveal"><form id="contactForm" class="bg-white text-forest rounded-[24px] p-6 lg:p-8 shadow-[0_20px_60px_rgba(0,0,0,.25)]"><div class="flex items-center justify-between gap-4"><h3 class="font-display text-xl font-semibold">Request Proforma Invoice</h3><span class="font-mono text-[10px] tracking-widest bg-emerald-50 text-emerald-700 px-2.5 py-1.5 rounded-full flex items-center gap-1.5 border border-emerald-100"><span class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span> Avg. reply 2h 14m</span></div><div class="grid sm:grid-cols-2 gap-4 mt-6"><div><label class="font-mono text-[11px] tracking-widest">FULL NAME *</label><input required name="name" placeholder="Anna Müller" class="mt-1 w-full px-4 py-3 rounded-xl border border-forest/10 bg-cream focus:outline-none focus:border-terracotta focus:ring-4 focus:ring-terracotta/10 text-sm transition"></div><div><label class="font-mono text-[11px] tracking-widest">COMPANY *</label><input required name="company" placeholder="BioMarkt GmbH" class="mt-1 w-full px-4 py-3 rounded-xl border border-forest/10 bg-cream focus:outline-none focus:border-terracotta focus:ring-4 focus:ring-terracotta/10 text-sm transition"></div><div><label class="font-mono text-[11px] tracking-widest">EMAIL *</label><input required type="email" name="email" placeholder="anna@biomarkt.de" class="mt-1 w-full px-4 py-3 rounded-xl border border-forest/10 bg-cream focus:outline-none focus:border-terracotta focus:ring-4 focus:ring-terracotta/10 text-sm transition"></div><div><label class="font-mono text-[11px] tracking-widest">DESTINATION *</label><select required name="country" class="mt-1 w-full px-4 py-3 rounded-xl border border-forest/10 bg-cream text-sm"><option value="">Select country</option><option>Germany</option><option>USA</option><option>Japan</option><option>UAE</option><option>UK</option><option>Australia</option><option>Other</option></select></div><div class="sm:col-span-2"><label class="font-mono text-[11px] tracking-widest">PRODUCTS OF INTEREST</label><div class="mt-1 flex flex-wrap gap-2" id="interestChips"><button type="button" class="chip px-3.5 py-1.5 rounded-full border border-forest/10 text-xs hover:bg-forest hover:text-white transition" data-value="Ceylon Tea">Ceylon Tea</button><button type="button" class="chip px-3.5 py-1.5 rounded-full border border-forest/10 text-xs hover:bg-forest hover:text-white transition" data-value="Cinnamon">Ceylon Cinnamon</button><button type="button" class="chip px-3.5 py-1.5 rounded-full border border-forest/10 text-xs hover:bg-forest hover:text-white transition" data-value="Pepper">Black Pepper</button><button type="button" class="chip px-3.5 py-1.5 rounded-full border border-forest/10 text-xs hover:bg-forest hover:text-white transition" data-value="Chili">Dried Chili</button><button type="button" class="chip px-3.5 py-1.5 rounded-full border border-forest/10 text-xs hover:bg-forest hover:text-white transition" data-value="Condiments">Condiments</button></div></div><div class="sm:col-span-2"><label class="font-mono text-[11px] tracking-widest">MESSAGE</label><textarea name="message" rows="3" placeholder="Volume (kg), packaging, target price & required docs..." class="mt-1 w-full px-4 py-3 rounded-xl border border-forest/10 bg-cream focus:outline-none focus:border-terracotta focus:ring-4 focus:ring-terracotta/10 text-sm transition"></textarea></div></div><label class="flex items-center gap-2 mt-4 text-xs text-forest/60"><input type="checkbox" required class="accent-terracotta"> I agree to receive proforma & lab docs.</label><button type="submit" id="submitBtn" class="w-full mt-6 py-3.5 bg-terracotta text-white rounded-full font-bold text-sm flex items-center justify-center gap-2 hover:bg-[#a94c18] transition shadow-[0_8px_20px_rgba(196,90,30,.3)]"><span id="submitText">Send Inquiry — Get PI in 4 Hours</span> <i class="ri-send-plane-line"></i></button><p class="text-center font-mono text-[10px] tracking-widest text-forest/40 mt-3">OR WHATSAPP • +94 77 123 4567</p></form></div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[#07140E] text-white/70 py-10 border-t border-white/5"><div class="max-w-[1280px] mx-auto px-4 lg:px-8"><div class="flex flex-col lg:flex-row justify-between gap-8"><div><div class="flex items-center gap-3 text-white"><div class="w-8 h-8 bg-terracotta rounded-lg flex items-center justify-center font-fraunces font-extrabold">C</div><span class="font-display font-bold tracking-wide">CEYLON ORIGIN</span><span class="font-mono text-[9px] tracking-widest opacity-60">EST. 1984</span></div><p class="mt-3 text-sm max-w-[360px] leading-relaxed text-white/60">Direct trade. Fully traceable. We ship excellence from Sri Lanka to the world.</p></div><div class="grid grid-cols-3 gap-8 font-mono text-xs"><div><p class="text-white font-bold tracking-widest mb-3">CATALOGUE</p><div class="space-y-2 opacity-70"><p>Ceylon Tea</p><p>Cinnamon & Spices</p><p>Dried Chili</p><p>Condiments</p></div></div><div><p class="text-white font-bold tracking-widest mb-3">COMPLIANCE</p><div class="space-y-2 opacity-70"><p>Certificates</p><p>Lab Reports</p><p>Traceability</p><p>MOQ & Terms</p></div></div><div><p class="text-white font-bold tracking-widest mb-3">CRAFTED BY</p><p class="text-amber font-bold">Front-End Showcase</p><p class="opacity-60 mt-1 leading-relaxed">Buttery 60fps scroll — no lag, pure craft.</p></div></div></div><div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-3 font-mono text-[11px] opacity-60"><p>© 2026 Ceylon Origin • Colombo • Lab-tested</p><p>Single HTML • Portfolio Grade • 60fps</p></div>
+  <div class="jd-credit" aria-label="Made by Janidu D."><img src="Creator.jpg" alt="Janidu D." loading="lazy" decoding="async" onerror="this.onerror=null;this.src='Creator.png'"><span>Made by <b>Janidu D.</b> — Property logo</span></div></div></footer>
+
+<div id="productModal" class="fixed inset-0 z-50 hidden"><div id="modalOverlay" class="absolute inset-0 bg-ink/60 backdrop-blur-sm"></div><div class="absolute inset-0 flex items-center justify-center p-4"><div class="bg-cream rounded-[24px] max-w-[920px] w-full max-h-[90vh] overflow-hidden flex flex-col lg:flex-row shadow-[0_20px_60px_rgba(0,0,0,.3)] relative"><button id="closeModal" class="absolute top-4 right-4 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow z-10 hover:bg-forest hover:text-white transition"><i class="ri-close-line"></i></button><div class="lg:w-[48%] relative bg-white"><img id="modalImg" src="" class="w-full h-[280px] lg:h-full object-cover" loading="eager" onerror="this.onerror=null;this.src=FALLBACK_IMG"><div class="absolute bottom-3 left-3 bg-white/95 rounded-full px-3 py-1.5 flex items-center gap-2 text-xs font-mono shadow"><span class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></span> IN STOCK • LOT READY</div></div><div class="flex-1 p-6 overflow-y-auto"><p id="modalCategory" class="font-mono text-[11px] tracking-[0.18em] text-terracotta"></p><h3 id="modalTitle" class="font-display text-2xl font-semibold mt-1"></h3><p id="modalOrigin" class="font-mono text-xs text-forest/60 mt-1"></p><div class="flex items-center gap-2 mt-3"><div class="flex text-amber text-sm"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><span id="modalRating" class="font-mono text-xs"></span><span class="font-mono text-xs text-forest/50">• Lab 98.4/100</span></div><p id="modalDesc" class="mt-4 text-sm leading-relaxed text-forest/70"></p><div class="mt-4 grid grid-cols-3 gap-2 text-center"><div class="bg-white rounded-xl p-3 border border-forest/5"><p class="font-mono text-[10px] tracking-widest opacity-60">MOQ</p><p id="modalMoq" class="font-bold text-sm"></p></div><div class="bg-white rounded-xl p-3 border border-forest/5"><p class="font-mono text-[10px] tracking-widest opacity-60">LEAD TIME</p><p class="font-bold text-sm">14–21 days</p></div><div class="bg-white rounded-xl p-3 border border-forest/5"><p class="font-mono text-[10px] tracking-widest opacity-60">CERTS</p><p class="font-bold text-xs">USDA • EU • JAS</p></div></div><div class="mt-5 flex items-end justify-between"><div><p class="font-mono text-[11px] tracking-widest text-forest/60">FOB COLOMBO</p><p class="font-fraunces text-3xl font-extrabold"><span id="modalPrice"></span> <span class="text-sm font-mono font-normal text-forest/60">/ kg</span></p></div><div class="flex items-center gap-1 bg-white rounded-full border border-forest/10 p-1 shadow-sm"><button onclick="modalQty(-50)" class="w-7 h-7 rounded-full hover:bg-cream flex items-center justify-center"><i class="ri-subtract-line text-sm"></i></button><span id="modalQty" class="w-16 text-center font-mono text-sm font-bold">250 kg</span><button onclick="modalQty(50)" class="w-7 h-7 rounded-full hover:bg-cream flex items-center justify-center"><i class="ri-add-line text-sm"></i></button></div></div><button id="modalAddBtn" class="w-full mt-4 py-3.5 bg-forest text-cream rounded-full font-bold text-sm flex items-center justify-center gap-2 hover:bg-moss transition"><i class="ri-shopping-bag-line"></i> Add to Inquiry • <span id="modalTotal">$0</span></button></div></div></div></div>
+<div id="toast" class="fixed bottom-4 left-1/2 -translate-x-1/2 bg-forest text-cream px-5 py-3 rounded-full shadow-xl flex items-center gap-3 translate-y-20 opacity-0 transition-all z-[60] font-mono text-xs border border-white/10"><span class="w-7 h-7 bg-emerald-500 rounded-full flex items-center justify-center"><i class="ri-check-line text-white"></i></span><span id="toastMsg">Added</span></div>
+
+<script>
+const products=[
+  {id:1,title:"Ceylon OP1 — Uva Highlands",cat:"tea",price:8.40,img:"https://www.cafe-tea-aire.co.uk/wp-content/uploads/2016/04/101-Ceylon-OP-Highlands-Uva-black-tea-pure-buy-online-loose-leaf-RFAISet.png",origin:"Ella • 1,240m • Hand-plucked",desc:"Whole-leaf Orange Pekoe 1, bright copper liquor, muscatel & wildflower notes. Vacuum nitrogen-flushed.",moq:"100 kg",rating:"4.9 (127)"},
+  {id:2,title:"Ceylon BOPF — Ruhuna Strong",cat:"tea",price:6.20,img:"https://artfultea.com/cdn/shop/files/X-BC_2B-_2BDarjeeling_2B_28bag_29_2B0920.jpg?v=1751137476",origin:"Matara • Low-grown • CTC",desc:"Full-bodied Broken Orange Pekoe Fannings, malty & brisk — perfect for blends.",moq:"100 kg",rating:"4.8 (94)"},
+  {id:3,title:"Ceylon Cinnamon — Alba Quills",cat:"spice",price:22.50,img:"https://www.greenholidaytravels.com/wp-content/uploads/2025/10/cinnamon-quill-845.jpg",origin:"Galle • 5yr vines • C5 Special",desc:"True Ceylon cinnamon, delicate sweet, ultra-low coumarin. Hand-rolled Alba.",moq:"100 kg",rating:"5.0 (89)"},
+  {id:4,title:"Black Pepper — TGSEB Globes",cat:"spice",price:9.80,img:"https://www.spicejungle.com/wp/spice/files/2016/10/where-does-black-pepper-come-from.jpg",origin:"Kandy • 600m • Vine-ripened",desc:"Tellicherry Garbled Special Extra Bold, 580 G/L, piperine 4.8%.",moq:"100 kg",rating:"4.9 (112)"},
+  {id:5,title:"Dried Red Chili — Premium Pods",cat:"spice",price:5.40,img:"https://cpimg.tistatic.com/12999165/b/4/Dry-Red-Chillies..webp",origin:"Anuradhapura • Sun-dried",desc:"Whole dried chili, 25,000–35,000 SHU, deep red, moisture <10%.",moq:"200 kg",rating:"4.7 (76)"},
+  {id:6,title:"Chili Flakes — Crushed 3-5mm",cat:"condiment",price:6.90,img:"https://www.foodstuff.no/users/foodstuff84907_mystore_no/images/2dWf2_Chilli_flake_3_til_5_mm_1.webp",origin:"Anuradhapura • Milled & sifted",desc:"Uniform crushed flakes with seeds, vibrant color, 20k SHU.",moq:"100 kg",rating:"4.8 (64)"},
+  {id:7,title:"Ceylon Cardamom — Bold Green",cat:"spice",price:28.00,img:"https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&auto=format&fit=crop&q=80",origin:"Knuckles • 1,100m",desc:"Extra bold 8mm capsules, intense sweet aroma, 8% oil.",moq:"50 kg",rating:"4.9 (41)"},
+  {id:8,title:"Coconut Chili Sambol — Retail Jar",cat:"condiment",price:4.20,img:"https://jungle.kitchen/cdn/shop/files/Coconut-Sambol-25.jpg?v=1763526981",origin:"Private Label • 200g Glass",desc:"Ready-to-eat sambol: chili, coconut, shallots & lime. 18-month shelf.",moq:"500 jars",rating:"4.8 (58)"},
+  {id:9,title:"Turmeric — Finger & Powder",cat:"spice",price:7.60,img:"https://res.cloudinary.com/dchek3sr8/image/upload/v1767610470/products/jiqfv8lbxzjnwxwcuryf.webp",origin:"Ampara • Curcumin 3.5%",desc:"Allepey finger, steam-polished, curcumin 3.2–3.8%.",moq:"100 kg",rating:"4.7 (52)"},
+];
+const markets=[
+  {id:"eu",name:"European Union",flag:"🇪🇺",vol:"68 MT / yr",desc:"Top SKUs: Ceylon Cinnamon, OP1 Tea, Black Pepper. 21 days CIF Rotterdam.",img:"https://images.unsplash.com/photo-1491555103944-7c647fd857e6?q=80&w=400&auto=format&fit=crop"},
+  {id:"usa",name:"United States",flag:"🇺🇸",vol:"42 MT / yr",desc:"Tea bags, Chili Flakes, Turmeric. FDA + USDA Organic.",img:"https://images.unsplash.com/photo-1501594907352-04cda38ebc29?q=80&w=400&auto=format&fit=crop"},
+  {id:"japan",name:"Japan",flag:"🇯🇵",vol:"31 MT / yr",desc:"Alba Cinnamon, Cardamom, Gift Teas. JAS + 400 panel.",img:"https://images.unsplash.com/photo-1492571350019-22de08371fd3?q=80&w=400&auto=format&fit=crop"},
+  {id:"middleeast",name:"GCC & Middle East",flag:"🇦🇪",vol:"55 MT / yr",desc:"Cinnamon bulk, Chili Pods, Pepper. 12-day CIF Jebel Ali.",img:"https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=400&auto=format&fit=crop"},
+  {id:"uk",name:"United Kingdom",flag:"🇬🇧",vol:"24 MT / yr",desc:"Retail private label +34% YoY.",img:"https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=400&auto=format&fit=crop"},
+  {id:"australia",name:"Australia",flag:"🇦🇺",vol:"18 MT / yr",desc:"Organic grocers & cafes. LCL monthly.",img:"https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?q=80&w=400&auto=format&fit=crop"},
+];
+// OPTIMIZED CANVAS: 20 particles, 30fps, no heavy repel, throttled
+(function(){
+  const c=document.getElementById('bgCanvas'); if(!c) return;
+  const ctx=c.getContext('2d'); let w,h, particles=[], dpr=window.devicePixelRatio||1;
+  function resize(){
+    dpr=Math.min(window.devicePixelRatio||1, 1.5); // cap DPR for perf
+    const r=c.getBoundingClientRect(); w=r.width; h=r.height;
+    c.width=w*dpr; c.height=h*dpr; c.style.width=w+'px'; c.style.height=h+'px';
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  window.addEventListener('resize', resize, {passive:true}); resize();
+  const N=20;
+  for(let i=0;i<N;i++) particles.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,r:Math.random()*1.1+.7});
+  let last=0;
+  function frame(t){
+    requestAnimationFrame(frame);
+    if(t-last < 33) return; // ~30fps cap
+    last=t;
+    ctx.clearRect(0,0,w,h);
+    for(let i=0;i<particles.length;i++) for(let j=i+1;j<particles.length;j++){
+      const dx=particles[i].x-particles[j].x, dy=particles[i].y-particles[j].y, dist=Math.hypot(dx,dy);
+      if(dist<120){ctx.strokeStyle=`rgba(14,36,23,${(1-dist/120)*0.07})`;ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(particles[i].x,particles[i].y);ctx.lineTo(particles[j].x,particles[j].y);ctx.stroke();}
+    }
+    particles.forEach(p=>{
+      p.x+=p.vx; p.y+=p.vy; if(p.x<0||p.x>w) p.vx*=-1; if(p.y<0||p.y>h) p.vy*=-1;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2); ctx.fillStyle='rgba(196,90,30,.28)'; ctx.fill();
+    });
+  }
+  requestAnimationFrame(frame);
+})();
+
+const grid=document.getElementById('productGrid'), searchInput=document.getElementById('productSearch'), clearSearch=document.getElementById('clearSearch'), productCount=document.getElementById('productCount');
+let activeFilter='all', searchQuery='', sortAsc=false;
+function renderProducts(){
+  grid.innerHTML='';
+  let filtered=products.filter(p=>{const mf=activeFilter==='all'||p.cat===activeFilter; const ms=!searchQuery||p.title.toLowerCase().includes(searchQuery)||p.origin.toLowerCase().includes(searchQuery); return mf&&ms;});
+  filtered=[...filtered].sort((a,b)=> sortAsc? a.price-b.price : 0);
+  productCount.textContent=`${filtered.length} product${filtered.length!==1?'s':''} • ${activeFilter==='all'?'all categories':activeFilter}`;
+  const frag=document.createDocumentFragment();
+  filtered.forEach(p=>{
+    const el=document.createElement('div');
+    el.className='product-card group bg-white rounded-[20px] overflow-hidden border border-forest/5 flex flex-col';
+    el.innerHTML=`
+      <div class="relative h-[232px] overflow-hidden cursor-pointer" onclick="openModal(${p.id})">
+        <img src="${p.img}" alt="${p.title}" loading="eager" fetchpriority="high" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.04] transition duration-500 bg-parchment" style="transform:translateZ(0)" onerror="this.onerror=null;this.src=FALLBACK_IMG">
+        <div class="absolute top-3 left-3 bg-white/95 px-2.5 py-1 rounded-full font-mono text-[10px] tracking-widest shadow">${p.cat.toUpperCase()} • ${p.moq} MOQ</div>
+        <div class="absolute top-3 right-3 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow group-hover:bg-forest group-hover:text-white transition"><i class="ri-eye-line"></i></div>
+        <div class="absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-black/45 to-transparent pointer-events-none"></div>
+        <div class="absolute bottom-3 left-3 right-3 flex items-end justify-between text-white"><div><p class="font-mono text-[10px] tracking-widest opacity-80">${p.origin}</p><p class="font-display font-bold leading-none text-[15px]">${p.title.split('—')[0]}</p></div><span class="bg-terracotta text-white px-3 py-1 rounded-full font-mono text-xs font-bold shadow">$${p.price.toFixed(2)}/kg</span></div>
+      </div>
+      <div class="p-4 flex-1 flex flex-col"><h3 class="font-bold leading-tight">${p.title}</h3><p class="text-sm text-forest/60 leading-relaxed mt-1" style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${p.desc}</p><div class="flex items-center gap-2 mt-3"><span class="text-amber text-xs flex"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></span><span class="font-mono text-xs text-forest/60">${p.rating}</span><span class="ml-auto font-mono text-[10px] px-2 py-1 bg-emerald-50 text-emerald-700 rounded-full border border-emerald-100">✓ LAB PASSED</span></div><div class="mt-4 flex gap-2"><button onclick="openModal(${p.id})" class="flex-1 py-2.5 bg-cream border border-forest/10 rounded-full text-sm font-bold hover:bg-parchment transition">View Lot</button><button onclick="quickAdd(${p.id})" class="flex-1 py-2.5 bg-forest text-cream rounded-full text-sm font-bold hover:bg-moss transition flex items-center justify-center gap-1 shadow">Add</button></div></div>`;
+    frag.appendChild(el);
+  });
+  grid.appendChild(frag);
+  if(filtered.length===0) grid.innerHTML=`<div class="col-span-full py-12 text-center bg-white rounded-2xl border border-dashed border-forest/15"><p class="font-display text-xl">No products found</p><p class="text-sm text-forest/60">Try another search</p><button onclick="clearFilters()" class="mt-3 px-4 py-2 bg-forest text-white rounded-full text-sm">Clear filters</button></div>`;
+}
+function clearFilters(){ activeFilter='all'; searchQuery=''; searchInput.value=''; clearSearch.classList.add('hidden'); document.querySelectorAll('.filter-btn').forEach(b=>{b.classList.remove('active','bg-forest','text-white','shadow'); b.classList.add('text-forest/60')}); document.querySelector('.filter-btn[data-filter="all"]').classList.add('active','bg-forest','text-white','shadow'); renderProducts();}
+renderProducts();
+document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.filter-btn').forEach(b=>{b.classList.remove('active','bg-forest','text-white','shadow'); b.classList.add('text-forest/60')});
+  btn.classList.add('active','bg-forest','text-white','shadow'); btn.classList.remove('text-forest/60');
+  activeFilter=btn.dataset.filter; renderProducts();
+}));
+searchInput.addEventListener('input', e=>{searchQuery=e.target.value.toLowerCase().trim(); clearSearch.classList.toggle('hidden', !searchQuery); renderProducts();});
+clearSearch.addEventListener('click', clearFilters);
+document.getElementById('sortPriceBtn').addEventListener('click', e=>{ sortAsc=!sortAsc; e.currentTarget.innerHTML= sortAsc? 'Sort: Price ↑ <i class="ri-arrow-up-line ml-1"></i>' : 'Sort: Featured <i class="ri-arrow-up-down-line ml-1"></i>'; renderProducts(); toast(sortAsc?'Sorted low → high':'Sorted featured');});
+
+const marketList=document.getElementById('marketList');
+markets.forEach(m=>{
+  const div=document.createElement('button'); div.className='text-left bg-white rounded-2xl p-4 border border-forest/5 hover:border-terracotta/30 hover:shadow-md transition flex gap-3 items-start w-full'; div.dataset.market=m.id;
+  div.innerHTML=`<span class="text-xl">${m.flag}</span><div class="flex-1"><p class="font-bold text-sm leading-none">${m.name}</p><p class="font-mono text-[10px] tracking-widest text-terracotta mt-1">${m.vol}</p><p class="text-xs text-forest/60 leading-relaxed mt-1">${m.desc}</p></div><i class="ri-arrow-right-s-line text-forest/20 mt-1"></i>`;
+  div.addEventListener('click',()=>selectMarket(m.id)); marketList.appendChild(div);
+});
+function selectMarket(id){
+  const m=markets.find(x=>x.id===id); if(!m) return;
+  document.getElementById('marketTitle').textContent=m.name+" — Active";
+  document.getElementById('marketDesc').textContent=m.desc;
+  document.getElementById('marketImg').src=m.img;
+  document.querySelectorAll('.market-dot').forEach(d=>d.classList.remove('ring-4','ring-amber/30'));
+  const dot=document.querySelector(`.market-dot[data-market="${id}"]`); if(dot) dot.classList.add('ring-4','ring-amber/30');
+  toast(`Market: ${m.name} • ${m.vol}`);
+}
+document.querySelectorAll('.market-dot').forEach(dot=>dot.addEventListener('click',()=>selectMarket(dot.dataset.market)));
+
+// Calculator
+const calcProductSel=document.getElementById('calcProduct');
+products.forEach(p=>{const o=document.createElement('option'); o.value=p.id; o.textContent=`${p.title} — $${p.price.toFixed(2)}/kg`; calcProductSel.appendChild(o);});
+const calcQty=document.getElementById('calcQty'), calcQtyVal=document.getElementById('calcQtyVal'), calcPack=document.getElementById('calcPack');
+let calcSelected=null;
+function updateCalc(){
+  const id=parseInt(calcProductSel.value); calcSelected=products.find(p=>p.id===id)||null;
+  const qty=parseInt(calcQty.value), packDelta=parseFloat(calcPack.value)||0;
+  calcQtyVal.textContent=qty+' kg'; document.getElementById('calcQtyDisplay').textContent=qty+' kg';
+  if(!calcSelected){ document.getElementById('calcName').textContent='Select a product'; document.getElementById('calcMeta').textContent='—'; document.getElementById('calcUnit').textContent='$0.00 / kg'; document.getElementById('calcPackDelta').textContent='$0.00'; document.getElementById('calcTotal').textContent='$0.00'; return;}
+  document.getElementById('calcName').textContent=calcSelected.title; document.getElementById('calcMeta').textContent=calcSelected.origin+' • '+calcSelected.moq+' MOQ';
+  document.getElementById('calcUnit').textContent=`$${calcSelected.price.toFixed(2)} / kg`;
+  const packCost=packDelta*qty; document.getElementById('calcPackDelta').textContent=packCost>0?`+$${packCost.toFixed(2)}`:'$0.00';
+  const total=qty*calcSelected.price+packCost; document.getElementById('calcTotal').textContent=`$${total.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}`;
+}
+calcProductSel.addEventListener('change',updateCalc); calcQty.addEventListener('input',updateCalc); calcPack.addEventListener('change',updateCalc);
+document.getElementById('calcIncoterm').addEventListener('change', e=>{ if(e.target.value.includes('CIF')) toast('CIF adds ~$0.38/kg freight');});
+function addCalcToCart(){ if(!calcSelected) return toast('Select a product first'); const qty=parseInt(calcQty.value), packDelta=parseFloat(calcPack.value)||0, packLabel=calcPack.options[calcPack.selectedIndex].text; addToCart(calcSelected.id,qty,packDelta,packLabel);}
+function copyQuote(){ const t=document.getElementById('calcTotal').textContent; if(t==='$0.00') return toast('Build a quote first'); copyText(`${document.getElementById('calcName').textContent} — ${document.getElementById('calcQtyDisplay').textContent} — ${t} FOB Colombo`); toast('Quote copied'); }
+let cart=[];
+function addToCart(id,qty=250,packDelta=0,packLabel='Bulk 25kg Kraft'){ const prod=products.find(p=>p.id===id); const ex=cart.find(c=>c.id===id&&c.packDelta===packDelta); if(ex) ex.qty+=qty; else cart.push({id,qty,packDelta,packLabel,prod}); renderCart(); openDrawer(); toast(`${prod.title.split('—')[0]} • ${qty}kg added`);}
+function quickAdd(id){ addToCart(id,250,0,'Bulk 25kg Kraft');}
+function renderCart(){
+  const lines=cart.length; document.getElementById('cartCount').textContent=lines; document.getElementById('navCartCount').textContent=lines;
+  const container=document.getElementById('cartItems');
+  if(cart.length===0){ container.innerHTML=`<div class="h-full flex flex-col items-center justify-center text-center py-12"><div class="w-16 h-16 rounded-full bg-parchment flex items-center justify-center mb-4"><i class="ri-shopping-basket-line text-2xl text-forest/40"></i></div><p class="font-display text-lg">Your basket is empty</p><p class="text-sm text-forest/60 max-w-[260px] mt-1">Add products to get FOB estimate. MOQ 100kg.</p><button onclick="scrollToProducts()" class="mt-4 px-5 py-2 bg-forest text-cream text-sm rounded-full">Browse Products</button></div>`; document.getElementById('cartSubtotal').textContent='$0.00'; document.getElementById('cartTotal').textContent='$0.00'; return;}
+  container.innerHTML=''; let subtotal=0; cart.forEach((c,idx)=>{ const line=(c.prod.price+c.packDelta)*c.qty; subtotal+=line; const row=document.createElement('div'); row.className='bg-white rounded-2xl p-3 border border-forest/5 flex gap-3 shadow-sm'; row.innerHTML=`<img src="${c.prod.img}" loading="eager" decoding="async" class="w-16 h-16 rounded-xl object-cover" onerror="this.onerror=null;this.src=FALLBACK_IMG"><div class="flex-1"><p class="font-bold text-sm leading-tight">${c.prod.title}</p><p class="font-mono text-[10px] text-forest/50">${c.packLabel} • $${c.prod.price.toFixed(2)}/kg ${c.packDelta>0?`+ $${c.packDelta.toFixed(2)}`:''}</p><div class="flex items-center gap-2 mt-2"><button onclick="updateQty(${idx},-50)" class="w-7 h-7 rounded-full border border-forest/10 flex items-center justify-center hover:bg-cream transition"><i class="ri-subtract-line text-xs"></i></button><span class="font-mono text-xs font-bold w-14 text-center">${c.qty} kg</span><button onclick="updateQty(${idx},50)" class="w-7 h-7 rounded-full border border-forest/10 flex items-center justify-center hover:bg-cream transition"><i class="ri-add-line text-xs"></i></button><span class="ml-auto font-mono text-xs font-bold">$${line.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}</span></div></div><button onclick="removeItem(${idx})" class="w-7 h-7 rounded-full bg-cream flex items-center justify-center hover:bg-red-50 hover:text-red-600 transition"><i class="ri-delete-bin-line text-xs"></i></button>`; container.appendChild(row);});
+  document.getElementById('cartSubtotal').textContent=`$${subtotal.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}`; document.getElementById('cartTotal').textContent=`$${subtotal.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}`;
+}
+function updateQty(idx,delta){ cart[idx].qty=Math.max(50,cart[idx].qty+delta); renderCart();}
+function removeItem(idx){ cart.splice(idx,1); renderCart(); toast('Removed');}
+function scrollToProducts(){ closeDrawerFunc(); const el=document.getElementById('products'); if(window.lenis) lenis.scrollTo(el,{offset:-68}); else el.scrollIntoView({behavior:'smooth'});}
+const drawer=document.getElementById('drawer'), overlay=document.getElementById('drawerOverlay');
+function openDrawer(){ drawer.classList.remove('translate-x-full'); overlay.classList.remove('hidden'); requestAnimationFrame(()=> overlay.classList.remove('opacity-0')); document.body.style.overflow='hidden';}
+function closeDrawerFunc(){ drawer.classList.add('translate-x-full'); overlay.classList.add('opacity-0'); setTimeout(()=>overlay.classList.add('hidden'),300); document.body.style.overflow='';}
+document.getElementById('openDrawerBtn').addEventListener('click',openDrawer);
+document.getElementById('closeDrawer').addEventListener('click',closeDrawerFunc);
+overlay.addEventListener('click',closeDrawerFunc);
+document.getElementById('requestQuoteBtn').addEventListener('click',()=>{
+  if(cart.length===0) return toast('Add at least one product');
+  closeDrawerFunc(); const el=document.getElementById('contact'); if(window.lenis) lenis.scrollTo(el,{offset:-20}); else el.scrollIntoView({behavior:'smooth'}); toast('Basket linked to form');
+  const summary=cart.map(c=>`${c.prod.title} — ${c.qty}kg (${c.packLabel})`).join(', ');
+  document.querySelector('textarea[name="message"]').value=`Inquiry basket: ${summary}. Please send FOB Colombo PI + lab & cert pack. Destination: `;
+});
+document.getElementById('clearCartBtn').addEventListener('click',()=>{ if(cart.length===0) return; cart=[]; renderCart(); toast('Basket cleared');});
+let modalQtyVal=250, modalProduct=null;
+function openModal(id){
+  modalProduct=products.find(p=>p.id===id); modalQtyVal=250;
+  document.getElementById('modalImg').src=modalProduct.img;
+  document.getElementById('modalCategory').textContent=modalProduct.cat.toUpperCase()+' • EXPORT GRADE';
+  document.getElementById('modalTitle').textContent=modalProduct.title;
+  document.getElementById('modalOrigin').textContent=modalProduct.origin;
+  document.getElementById('modalRating').textContent=modalProduct.rating;
+  document.getElementById('modalDesc').textContent=modalProduct.desc;
+  document.getElementById('modalMoq').textContent=modalProduct.moq;
+  document.getElementById('modalPrice').textContent=`$${modalProduct.price.toFixed(2)}`;
+  updateModalTotal(); document.getElementById('productModal').classList.remove('hidden'); document.body.style.overflow='hidden';
+}
+function closeModalFunc(){ document.getElementById('productModal').classList.add('hidden'); document.body.style.overflow='';}
+document.getElementById('closeModal').addEventListener('click',closeModalFunc);
+document.getElementById('modalOverlay').addEventListener('click',closeModalFunc);
+function modalQty(delta){ modalQtyVal=Math.max(50,modalQtyVal+delta); updateModalTotal();}
+function updateModalTotal(){ if(!modalProduct) return; document.getElementById('modalQty').textContent=modalQtyVal+' kg'; document.getElementById('modalTotal').textContent=`$${(modalProduct.price*modalQtyVal).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2})}`;}
+document.getElementById('modalAddBtn').addEventListener('click',()=>{ if(!modalProduct) return; addToCart(modalProduct.id,modalQtyVal,0,'Bulk 25kg Kraft'); closeModalFunc();});
+let toastTimer; function toast(msg){ const t=document.getElementById('toast'); document.getElementById('toastMsg').textContent=msg; t.classList.remove('translate-y-20','opacity-0'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.add('translate-y-20','opacity-0'),2600);}
+function copyText(txt){ if(navigator.clipboard) navigator.clipboard.writeText(txt).catch(()=>{}); else {const ta=document.createElement('textarea'); ta.value=txt; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();} }
+const chips=document.querySelectorAll('.chip'); let selected=new Set();
+chips.forEach(ch=>ch.addEventListener('click',()=>{ const v=ch.dataset.value; if(selected.has(v)){selected.delete(v); ch.classList.remove('bg-forest','text-white','border-forest'); ch.classList.add('border-forest/10');} else{selected.add(v); ch.classList.add('bg-forest','text-white','border-forest'); ch.classList.remove('border-forest/10');}}));
+document.getElementById('contactForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const btn=document.getElementById('submitBtn'), txt=document.getElementById('submitText');
+  btn.disabled=true; txt.textContent='Sending…'; btn.classList.add('opacity-80');
+  setTimeout(()=>{ toast('Inquiry sent — PI in 4 hours ✦'); e.target.reset(); selected.clear(); chips.forEach(c=>{c.classList.remove('bg-forest','text-white','border-forest'); c.classList.add('border-forest/10')}); btn.disabled=false; txt.textContent='Send Inquiry — Get PI in 4 Hours'; btn.classList.remove('opacity-80');}, 900);
+});
+document.getElementById('mobileMenuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+document.querySelectorAll('.mobile-link').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('hidden')));
+const testiWrap=document.getElementById('testiWrap');
+document.getElementById('testPrev').addEventListener('click',()=> testiWrap.scrollBy({left:-380, behavior:'smooth'}));
+document.getElementById('testNext').addEventListener('click',()=> testiWrap.scrollBy({left:380, behavior:'smooth'}));
+let autoTesti=setInterval(()=>{ if(document.visibilityState==='visible' && testiWrap) { if(testiWrap.scrollLeft + testiWrap.clientWidth >= testiWrap.scrollWidth - 8) testiWrap.scrollTo({left:0, behavior:'smooth'}); else testiWrap.scrollBy({left:380, behavior:'smooth'});} }, 4200);
+testiWrap.addEventListener('mouseenter',()=>clearInterval(autoTesti)); testiWrap.addEventListener('mouseleave',()=> autoTesti=setInterval(()=>{ if(testiWrap.scrollLeft + testiWrap.clientWidth >= testiWrap.scrollWidth - 8) testiWrap.scrollTo({left:0, behavior:'smooth'}); else testiWrap.scrollBy({left:380, behavior:'smooth'});},4200));
+
+// OPTIMIZED SCROLL HANDLER: rAF throttled
+const navbar=document.getElementById('navbar'), progress=document.getElementById('progress');
+let ticking=false, lastY=0;
+function onScroll(){
+  lastY=window.scrollY;
+  if(!ticking){ requestAnimationFrame(()=>{
+    const y=lastY;
+    if(y>16){ navbar.classList.add('bg-cream/85','glass-nav','shadow-sm','border-b','border-forest/5'); navbar.classList.remove('bg-transparent');}
+    else{ navbar.classList.remove('bg-cream/85','glass-nav','shadow-sm','border-b','border-forest/5'); navbar.classList.add('bg-transparent');}
+    const h=document.documentElement.scrollHeight - window.innerHeight; progress.style.width=(h>0? y/h*100:0)+'%';
+    const proc=document.getElementById('process'); if(proc){ const rect=proc.getBoundingClientRect(); const pct=Math.min(100,Math.max(0,(window.innerHeight-rect.top)/rect.height*100*1.2)); document.getElementById('processLine').style.width=(pct/1.5)+'%';}
+    ticking=false;
+  }); ticking=true; }
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+
+// Preloader — REAL image preloading, no missing product images (FALLBACK_IMG already defined in head)
+const loaderBar=document.getElementById('loaderBar'), loaderPct=document.getElementById('loaderPct'), loaderStatus=document.getElementById('loaderStatus'), preloader=document.getElementById('preloader');
+const statuses=['LOADING HARVEST DATA…','VERIFYING CERTIFICATES…','PRELOADING PRODUCT IMAGES…','READY'];
+let pct=0, iv=null, done=false;
+function setPct(v, statusIdx){
+  pct=Math.min(100, Math.max(0, v));
+  loaderBar.style.width=pct+'%';
+  loaderPct.textContent=Math.floor(pct)+'%';
+  if(statusIdx!==undefined) loaderStatus.textContent=statuses[statusIdx];
+  else if(pct<34) loaderStatus.textContent=statuses[0];
+  else if(pct<66) loaderStatus.textContent=statuses[1];
+  else if(pct<100) loaderStatus.textContent=statuses[2];
+  else loaderStatus.textContent=statuses[3];
+}
+function doneLoading(){
+  if(done) return; done=true;
+  if(iv) clearInterval(iv);
+  setPct(100,3);
+  // ensure product cards re-render with fully cached images — fixes random missing until scroll
+  try{ renderProducts(); }catch(e){}
+  setTimeout(()=>{ gsap.to(preloader,{y:'-100%', duration:.9, ease:'power4.inOut', onComplete:()=> preloader.style.display='none'}); gsap.from('.hero-line',{y:'100%', duration:1, stagger:.08, ease:'power4.out', delay:.15}); document.querySelectorAll('.counter').forEach(el=>{ const t=parseInt(el.dataset.target); gsap.to({v:0},{v:t, duration:1.5, ease:'power2.out', onUpdate:function(){ el.textContent=Math.floor(this.targets()[0].v).toLocaleString();}});}); gsap.to('.reveal',{y:0, opacity:1, duration:.8, stagger:.05, ease:'power3.out', delay:.3}); ScrollTrigger.refresh();
+  // force decode all product images after reveal
+  document.querySelectorAll('#productGrid img').forEach(img=>{ if(img.decode) img.decode().catch(()=>{}); });
+  },340);
+}
+preloader.addEventListener('dblclick', doneLoading);
+window.addEventListener('keydown', e=>{ if(preloader.style.display!=='none' && (e.key==='Enter' || e.key==='Escape')) doneLoading(); });
+// collect ALL images to preload — products + hero + origin + founder + markets + avatars (so USA/Australia never blank)
+const ALL_IMAGES = [
+  ...products.map(p=>p.img),
+  document.getElementById('heroImg')?.src,
+  "https://media.tacdn.com/media/attractions-splice-spp-674x446/06/74/b6/5e.jpg",
+  "https://www.greenholidaytravels.com/wp-content/uploads/2025/10/cinnamon-quill-845.jpg",
+  "https://www.srilankabusiness.com/images/blog2020/12-herbs-and-spices/spices.jpg",
+  "https://bmkltsly13vb.compat.objectstorage.ap-mumbai-1.oraclecloud.com/cdn.ft.lk/assets/uploads/image_c82043139d.jpg",
+  ...markets.map(m=>m.img),
+  "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=100&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=100&auto=format&fit=crop",
+  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop"
+].filter(Boolean);
+let loaded=0;
+const total=ALL_IMAGES.length;
+function updateProgress(){ const p = total ? Math.round((loaded/total)*100) : 100; setPct(p); if(loaded>=total) doneLoading(); }
+ALL_IMAGES.forEach(src=>{
+  const img=new Image();
+  const onDone=()=>{ loaded++; updateProgress(); };
+  img.onload=onDone; img.onerror=()=>{ console.warn('preload failed:',src); onDone(); };
+  img.src=src;
+});
+// fallback fake progress if images stall (slow network)
+let fake=0;
+iv=setInterval(()=>{ if(done) return; fake=Math.min(88, fake + Math.random()*6); if(fake > pct) setPct(fake); },90);
+// hard timeout — never hang longer than 4.5s
+setTimeout(()=>{ if(!done){ console.warn('preload timeout — showing site'); doneLoading(); }}, 2000);
+
+// cursor — only desktop, rAF
+const dot=document.getElementById('cursorDot'), ring=document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0; window.addEventListener('mousemove',e=>{mx=e.clientX; my=e.clientY; dot.style.left=mx-3+'px'; dot.style.top=my-3+'px';},{passive:true});
+(function animate(){ rx+=(mx-rx)*.14; ry+=(my-ry)*.14; ring.style.left=rx-17+'px'; ring.style.top=ry-17+'px'; requestAnimationFrame(animate);})();
+document.querySelectorAll('a,button').forEach(el=>{ el.addEventListener('mouseenter',()=>{ ring.style.width='46px'; ring.style.height='46px'; ring.style.background='rgba(196,90,30,.08)'; ring.style.borderColor='rgba(196,90,30,.6)';}); el.addEventListener('mouseleave',()=>{ ring.style.width='34px'; ring.style.height='34px'; ring.style.background='transparent'; ring.style.borderColor='rgba(196,90,30,.35)';});});
+// magnetic — ONLY hero buttons for perf
+document.querySelectorAll('.magnetic').forEach(btn=>{
+  btn.addEventListener('mousemove', e=>{const r=btn.getBoundingClientRect(), x=e.clientX-r.left-r.width/2, y=e.clientY-r.top-r.height/2; btn.style.transform=`translate(${x*0.11}px, ${y*0.18}px)`;},{passive:true});
+  btn.addEventListener('mouseleave', ()=> btn.style.transform='');
+});
+const lenis=new Lenis({autoRaf:true, lerp:0.075, wheelMultiplier:.92});
+gsap.registerPlugin(ScrollTrigger);
+// Batch reveals for perf
+ScrollTrigger.batch(".reveal", {
+  onEnter: batch => gsap.to(batch, {y:0, opacity:1, duration:.7, stagger:.06, overwrite:true, ease:'power3.out'}),
+  start: "top 92%",
+  once: true
+});
+// FINAL — responsive release polish
+window.addEventListener('resize', ()=>{ if(window.innerWidth>=1024) document.getElementById('mobileMenu').classList.add('hidden'); ScrollTrigger.refresh(); }, {passive:true});
+document.addEventListener('touchstart', ()=>{}, {passive:true});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{ a.addEventListener('click', e=>{ const id=a.getAttribute('href'); if(id.length>1){ const t=document.querySelector(id); if(t){ e.preventDefault(); if(window.lenis) lenis.scrollTo(t,{offset:-68}); else t.scrollIntoView({behavior:'smooth'}); } } });});
+// NAV HIGHLIGHT — scroll spy (products / process / origin / certs / contact)
+const navSections = ['origin','products','process','certs','contact']; // DOM order for accurate detection
+const navLinks = document.querySelectorAll('[data-nav]');
+function updateNavActive(e){
+  const y = (e && typeof e.animatedScroll === 'number') ? e.animatedScroll : window.scrollY;
+  const scrollPos = y + 110;
+  let current = null;
+  if(y < 120) current = null;
+  else {
+    for(const id of navSections){
+      const el=document.getElementById(id);
+      if(!el) continue;
+      if(el.offsetTop <= scrollPos) current = id;
+    }
+  }
+  navLinks.forEach(a=>{
+    const isActive = a.getAttribute('data-nav') === current;
+    a.classList.toggle('active', isActive);
+  });
+}
+window.addEventListener('scroll', updateNavActive, {passive:true});
+if(window.lenis) window.lenis.on('scroll', updateNavActive);
+updateNavActive();
+window.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeModalFunc(); closeDrawerFunc(); }});
+updateCalc(); selectMarket('eu'); renderCart();
+</script>
+
+<script>
+// JD Portfolio iframe fix — instant show, no white screen 30s
+(function(){
+  if(window.self === window.top) return;
+  // Reduce any hard timeout quickly
+  setTimeout(function(){
+    document.documentElement.style.background = '#0a1e22';
+    var els = document.querySelectorAll('#preloader, #loader, .loader, .preloader, #scrollBar, .loader-box');
+    els.forEach(function(el){
+      if(!el) return;
+      el.style.transition = 'opacity .45s ease';
+      el.style.opacity = '0';
+      setTimeout(function(){ el.style.display='none'; el.classList && el.classList.add('hide'); }, 460);
+    });
+    // call doneLoading if exists
+    try{
+      if(typeof doneLoading === 'function') doneLoading();
+      if(typeof hideLoader === 'function') hideLoader();
+    }catch(e){}
+    // force reveal
+    document.querySelectorAll('.reveal').forEach(function(r){ r.classList.add('in'); r.style.opacity='1'; r.style.transform='none'; });
+    document.body.style.overflow = 'auto';
+  }, 280);
+  // also kill any 4.5s timeout sooner
+  setTimeout(function(){
+    var p = document.getElementById('preloader')||document.getElementById('loader');
+    if(p && p.style.display!=='none' && getComputedStyle(p).opacity!=='0'){
+      p.style.opacity='0';
+      setTimeout(()=>{ p.style.display='none'; }, 400);
+    }
+  }, 900);
+})();
+</script>
+
+</body>
+</html>
